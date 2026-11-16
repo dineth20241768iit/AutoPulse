@@ -1,19 +1,22 @@
 from flask import Flask, jsonify
 from flask_cors import CORS
+import config, db
+from routes.api import api_bp
 
-app = Flask(__name__)
-CORS(app)
+def create_app(test_config=None):
+    app = Flask(__name__)
+    app.config["DATABASE"] = config.DATABASE_PATH
+    if test_config:
+        app.config.update(test_config)
+    CORS(app)
+    app.teardown_appcontext(db.close_db)
+    app.register_blueprint(api_bp, url_prefix="/api")
 
+    @app.errorhandler(404)
+    def not_found(error):
+        return jsonify({"error": "That URL does not exist."}), 404
 
-@app.get("/api/health")
-def health():
-    return jsonify({"status": "ok"})
-
-
-@app.errorhandler(404)
-def not_found(error):
-    return jsonify({"error": "That URL does not exist."}), 404
-
+    return app
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    create_app().run(debug=True)
