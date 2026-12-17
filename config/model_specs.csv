@@ -1,0 +1,226 @@
+make,model,aliases,fuel_typical,fuel_exact,transmission_typical,engine_cc_typical,body_type_typical
+Toyota,Aqua,aqua|aqwa,hybrid,TRUE,automatic,1500,hatchback
+Toyota,Prius,prius,hybrid,FALSE,automatic,1800,hatchback
+Toyota,Axio,axio|corolla axio,petrol,FALSE,automatic,1500,saloon
+Toyota,Allion,allion,petrol,FALSE,automatic,1500,saloon
+Toyota,Premio,premio,petrol,FALSE,automatic,1500,saloon
+Toyota,Vitz,vitz|vits|yaris vitz,petrol,FALSE,automatic,1000,hatchback
+Toyota,Yaris,yaris,petrol,FALSE,automatic,1300,hatchback
+Toyota,Yaris Cross,yaris cross,hybrid,FALSE,automatic,1500,suv
+Toyota,Passo,passo,petrol,FALSE,automatic,1000,hatchback
+Toyota,Pixis,pixis,petrol,FALSE,automatic,660,hatchback
+Toyota,Raize,raize,petrol,FALSE,automatic,1000,suv
+Toyota,Rush,rush,petrol,FALSE,automatic,1500,suv
+Toyota,Taisor,taisor,petrol,FALSE,automatic,1000,suv
+Toyota,C-HR,chr|c-hr|ch-r|c hr,hybrid,FALSE,automatic,1800,suv
+Toyota,Corolla,corolla|ce100|ce110|ae100|ae110|ae111|ke20|ke30|ke70|ee90|ae91|nze121|corolla 121|141,petrol,FALSE,manual,1300,saloon
+Toyota,Sprinter,sprinter,petrol,FALSE,manual,1300,saloon
+Toyota,Carina,carina,petrol,FALSE,manual,1500,saloon
+Toyota,Corona,corona,petrol,FALSE,manual,1500,saloon
+Toyota,Camry,camry,petrol,FALSE,automatic,2500,saloon
+Toyota,Crown,crown,petrol,FALSE,automatic,2500,saloon
+Toyota,Belta,belta,petrol,FALSE,automatic,1300,saloon
+Toyota,Vios,vios,petrol,FALSE,automatic,1500,saloon
+Toyota,Starlet,starlet,petrol,FALSE,manual,1300,hatchback
+Toyota,Tercel,tercel,petrol,FALSE,manual,1300,saloon
+Toyota,Land Cruiser Prado,prado|land cruiser prado|landcruiser prado,diesel,FALSE,automatic,3000,suv
+Toyota,Land Cruiser,land cruiser|landcruiser|sahara|lc200|lc300|v8,diesel,FALSE,automatic,4500,suv
+Toyota,Fortuner,fortuner,diesel,FALSE,automatic,2800,suv
+Toyota,RAV4,rav4|rav 4,petrol,FALSE,automatic,2000,suv
+Toyota,Harrier,harrier,petrol,FALSE,automatic,2000,suv
+Toyota,Vanguard,vanguard,petrol,FALSE,automatic,2400,suv
+Toyota,Hilux,hilux,diesel,FALSE,manual,2400,pickup
+Suzuki,Wagon R,wagon r|wagonr|wagon-r|wagon|stingray,petrol,FALSE,automatic,660,hatchback
+Suzuki,Alto,alto|alto.easy|alto easy|alto lapin,petrol,FALSE,manual,800,hatchback
+Suzuki,Swift,swift,petrol,FALSE,automatic,1200,hatchback
+Suzuki,Celerio,celerio,petrol,FALSE,manual,1000,hatchback
+Suzuki,Spacia,spacia,petrol,FALSE,automatic,660,hatchback
+Suzuki,Hustler,hustler,petrol,FALSE,automatic,660,hatchback
+Suzuki,Estilo,estilo,petrol,FALSE,manual,1000,hatchback
+Suzuki,Every,every,petrol,FALSE,manual,660,van
+Suzuki,Baleno,baleno,petrol,FALSE,automatic,1200,hatchback
+Suzuki,Ciaz,ciaz,petrol,FALSE,automatic,1400,saloon
+Suzuki,Ertiga,ertiga,petrol,FALSE,automatic,1500,mpv
+Suzuki,Dzire,dzire,petrol,FALSE,manual,1200,saloon
+Suzuki,S-Presso,s-presso|spresso|s presso,petrol,FALSE,manual,1000,hatchback
+Suzuki,XBee,xbee|x bee,hybrid,FALSE,automatic,1000,suv
+Suzuki,Jimny,jimny,petrol,FALSE,manual,660,suv
+Suzuki,Vitara,vitara|grand vitara|escudo,petrol,FALSE,automatic,2000,suv
+Suzuki,Fronx,fronx,petrol,FALSE,automatic,1200,suv
+Suzuki,Cultus,cultus,petrol,FALSE,manual,1000,hatchback
+Suzuki,Maruti,maruti|maruti 800,petrol,FALSE,manual,800,hatchback
+Maruti Suzuki,Alto,alto,petrol,FALSE,manual,800,hatchback
+Maruti Suzuki,Wagon R,wagon r|wagonr,petrol,FALSE,manual,1000,hatchback
+Maruti Suzuki,Swift,swift,petrol,FALSE,manual,1200,hatchback
+Maruti Suzuki,800,800,petrol,FALSE,manual,800,hatchback
+Honda,Vezel,vezel,hybrid,FALSE,automatic,1500,suv
+Honda,Fit,fit|jazz,petrol,FALSE,automatic,1300,hatchback
+Honda,Fit Shuttle,fit shuttle|shuttle,hybrid,FALSE,automatic,1500,station_wagon
+Honda,Grace,grace,hybrid,FALSE,automatic,1500,saloon
+Honda,Insight,insight,hybrid,TRUE,automatic,1300,hatchback
+Honda,Civic,civic,petrol,FALSE,automatic,1500,saloon
+Honda,City,city,petrol,FALSE,automatic,1500,saloon
+Honda,Accord,accord,petrol,FALSE,automatic,2000,saloon
+Honda,CR-V,crv|cr-v|cr v,petrol,FALSE,automatic,2000,suv
+Honda,WR-V,wrv|wr-v,petrol,FALSE,automatic,1200,suv
+Honda,N-BOX,n box|nbox|n-box,petrol,FALSE,automatic,660,hatchback
+Honda,N-WGN,n wgn|nwgn|n-wgn,petrol,FALSE,automatic,660,hatchback
+Honda,Freed,freed,hybrid,FALSE,automatic,1500,mpv
+Nissan,Leaf,leaf,electric,TRUE,automatic,,hatchback
+Nissan,March,march,petrol,FALSE,automatic,1200,hatchback
+Nissan,Note,note|e-power|epower,hybrid,FALSE,automatic,1200,hatchback
+Nissan,Sunny,sunny|fb14|fb15|b12|b13|n16|b14,petrol,FALSE,manual,1300,saloon
+Nissan,Bluebird,bluebird|blue bird|sylphy,petrol,FALSE,automatic,1800,saloon
+Nissan,Tiida,tiida,petrol,FALSE,automatic,1500,hatchback
+Nissan,AD Wagon,ad wagon|ad|wingroad|wing road,petrol,FALSE,manual,1300,station_wagon
+Nissan,Dayz,dayz|days,petrol,FALSE,automatic,660,hatchback
+Nissan,Pulsar,pulsar,petrol,FALSE,manual,1500,saloon
+Nissan,X-Trail,x-trail|xtrail|x trail,petrol,FALSE,automatic,2000,suv
+Nissan,Kicks,kicks,hybrid,FALSE,automatic,1200,suv
+Nissan,Juke,juke,petrol,FALSE,automatic,1500,suv
+Nissan,Qashqai,qashqai,petrol,FALSE,automatic,2000,suv
+Nissan,Patrol,patrol,diesel,FALSE,manual,4200,suv
+Nissan,Navara,navara,diesel,FALSE,manual,2500,pickup
+Nissan,Serena,serena,petrol,FALSE,automatic,2000,mpv
+Nissan,Skyline,skyline,petrol,FALSE,automatic,2500,saloon
+Nissan,Cefiro,cefiro,petrol,FALSE,automatic,2000,saloon
+Mitsubishi,Montero,montero|pajero|shogun,diesel,FALSE,automatic,3200,suv
+Mitsubishi,Outlander,outlander,petrol,FALSE,automatic,2400,suv
+Mitsubishi,Lancer,lancer|cs1|ck1|cedia,petrol,FALSE,manual,1500,saloon
+Mitsubishi,Mirage,mirage,petrol,FALSE,automatic,1000,hatchback
+Mitsubishi,Attrage,attrage,petrol,FALSE,automatic,1200,saloon
+Mitsubishi,Xpander,xpander,petrol,FALSE,automatic,1500,mpv
+Mitsubishi,Eclipse Cross,eclipse cross,petrol,FALSE,automatic,1500,suv
+Mitsubishi,eK Wagon,ek wagon|ek-wagon|ek custom|ek space,petrol,FALSE,automatic,660,hatchback
+Mitsubishi,L200,l200|strada|triton,diesel,FALSE,manual,2500,pickup
+Mitsubishi,Colt,colt,petrol,FALSE,automatic,1300,hatchback
+Mitsubishi,Galant,galant,petrol,FALSE,automatic,1800,saloon
+Daihatsu,Mira,mira|mira es|cuore,petrol,FALSE,automatic,660,hatchback
+Daihatsu,Move,move|move canbus|canbus,petrol,FALSE,automatic,660,hatchback
+Daihatsu,Tanto,tanto,petrol,FALSE,automatic,660,hatchback
+Daihatsu,Cast,cast|cast activa,petrol,FALSE,automatic,660,hatchback
+Daihatsu,Boon,boon,petrol,FALSE,automatic,1000,hatchback
+Daihatsu,Thor,thor,petrol,FALSE,automatic,1000,mpv
+Daihatsu,Rocky,rocky,petrol,FALSE,automatic,1000,suv
+Daihatsu,Taft,taft,petrol,FALSE,automatic,660,suv
+Daihatsu,Terios,terios,petrol,FALSE,automatic,1300,suv
+Daihatsu,Charade,charade,petrol,FALSE,manual,1000,hatchback
+Daihatsu,Hijet,hijet,petrol,FALSE,manual,660,van
+Perodua,Axia,axia,petrol,FALSE,automatic,1000,hatchback
+Perodua,Bezza,bezza,petrol,FALSE,automatic,1000,saloon
+Perodua,Viva,viva|viva elite,petrol,FALSE,manual,1000,hatchback
+Perodua,Kelisa,kelisa,petrol,FALSE,manual,850,hatchback
+Perodua,Kenari,kenari,petrol,FALSE,manual,1000,hatchback
+Micro,Panda,panda|panda cross,petrol,FALSE,manual,1000,hatchback
+Micro,Trend,trend,petrol,FALSE,manual,1000,hatchback
+Micro,MX7,mx7|mx-7|mx 7,petrol,FALSE,manual,1500,suv
+Micro,Emgrand,emgrand|ec7,petrol,FALSE,manual,1500,saloon
+Micro,Geely,geely,petrol,FALSE,manual,1000,hatchback
+Micro,Privilege,privilage|privilege,petrol,FALSE,manual,1000,hatchback
+Micro,Glory,glory,petrol,FALSE,manual,1500,suv
+Micro,Actyon,actyon,diesel,FALSE,manual,2000,suv
+Micro,Rexton,rexton,diesel,FALSE,automatic,2700,suv
+Micro,Korando,korando|korondo,diesel,FALSE,manual,2000,suv
+Micro,Kyron,kyron,diesel,FALSE,manual,2000,suv
+Micro,Tivoli,tivoli,petrol,FALSE,automatic,1600,suv
+Hyundai,Eon,eon,petrol,FALSE,manual,800,hatchback
+Hyundai,Grand i10,grand i10|i10,petrol,FALSE,manual,1200,hatchback
+Hyundai,i20,i20,petrol,FALSE,manual,1200,hatchback
+Hyundai,Santro,santro|atos,petrol,FALSE,manual,1100,hatchback
+Hyundai,Elantra,elantra,petrol,FALSE,automatic,1600,saloon
+Hyundai,Accent,accent,petrol,FALSE,manual,1500,saloon
+Hyundai,Tucson,tucson,diesel,FALSE,automatic,2000,suv
+Hyundai,Santa Fe,santa fe|santafe,diesel,FALSE,automatic,2200,suv
+Hyundai,Creta,creta,petrol,FALSE,automatic,1500,suv
+Kia,Picanto,picanto,petrol,FALSE,manual,1000,hatchback
+Kia,Sportage,sportage,diesel,FALSE,automatic,2000,suv
+Kia,Sorento,sorento,diesel,FALSE,automatic,2200,suv
+Kia,Rio,rio,petrol,FALSE,manual,1400,hatchback
+Kia,Sonet,sonet,petrol,FALSE,automatic,1200,suv
+Mazda,Demio,demio|mazda 2|mazda2,petrol,FALSE,automatic,1300,hatchback
+Mazda,Axela,axela|mazda 3|mazda3,petrol,FALSE,automatic,1500,hatchback
+Mazda,Familia,familia,petrol,FALSE,manual,1300,saloon
+Mazda,CX-5,cx-5|cx5|cx 5,diesel,FALSE,automatic,2200,suv
+Mazda,CX-3,cx-3|cx3|cx 3,diesel,FALSE,automatic,1500,suv
+Mazda,Flair,flair,petrol,FALSE,automatic,660,hatchback
+Mazda,Carol,carol,petrol,FALSE,automatic,660,hatchback
+Mazda,BT-50,bt-50|bt50|bt 50,diesel,FALSE,manual,2500,pickup
+BMW,3 Series,318i|320i|320d|325i|330e|3 series,petrol,FALSE,automatic,2000,saloon
+BMW,5 Series,520d|520i|525i|530e|530i|5 series,petrol,FALSE,automatic,2000,saloon
+BMW,X1,x1,petrol,FALSE,automatic,1500,suv
+BMW,X3,x3,petrol,FALSE,automatic,2000,suv
+BMW,X5,x5,diesel,FALSE,automatic,3000,suv
+BMW,i3,i3,electric,FALSE,automatic,,hatchback
+BMW,225xe,225xe,hybrid,TRUE,automatic,1500,mpv
+Mercedes-Benz,C-Class,c160|c180|c200|c220|c250|c300|c350|c class|c-class,petrol,FALSE,automatic,1600,saloon
+Mercedes-Benz,E-Class,e200|e220|e240|e250|e300|e350|e class|e-class,petrol,FALSE,automatic,2000,saloon
+Mercedes-Benz,A-Class,a180|a200|a class|a-class,petrol,FALSE,automatic,1600,hatchback
+Mercedes-Benz,CLA,cla 180|cla180|cla 200|cla200|cla,petrol,FALSE,automatic,1600,saloon
+Mercedes-Benz,GLA,gla 200|gla200|gla,petrol,FALSE,automatic,1600,suv
+Mercedes-Benz,S-Class,s300|s350|s400|s class|s-class,petrol,FALSE,automatic,3000,saloon
+Audi,A3,a3,petrol,FALSE,automatic,1400,saloon
+Audi,A4,a4,petrol,FALSE,automatic,1800,saloon
+Audi,A6,a6,petrol,FALSE,automatic,2000,saloon
+Audi,Q2,q2,petrol,FALSE,automatic,1000,suv
+Audi,Q3,q3,petrol,FALSE,automatic,1400,suv
+Audi,Q5,q5,petrol,FALSE,automatic,2000,suv
+Audi,Q7,q7,diesel,FALSE,automatic,3000,suv
+Land Rover,Range Rover Sport,range rover sport|range sport|rr sport,petrol,FALSE,automatic,3000,suv
+Land Rover,Range Rover Evoque,evoque|range rover evoque,petrol,FALSE,automatic,2000,suv
+Land Rover,Range Rover,range rover|vogue,petrol,FALSE,automatic,3000,suv
+Land Rover,Discovery,discovery|discovery sport,diesel,FALSE,automatic,2000,suv
+Land Rover,Defender,defender,diesel,FALSE,manual,2400,suv
+Land Rover,Freelander,freelander,diesel,FALSE,automatic,2200,suv
+Lexus,RX,rx|rx450h|rx400h|rx400,hybrid,FALSE,automatic,3500,suv
+Lexus,NX,nx|nx300h,hybrid,FALSE,automatic,2500,suv
+Tesla,Model 3,model 3|model3,electric,TRUE,automatic,,saloon
+Tesla,Model Y,model y|modely,electric,TRUE,automatic,,suv
+BYD,Atto 3,atto 3|atto3,electric,TRUE,automatic,,suv
+BYD,Dolphin,dolphin,electric,TRUE,automatic,,hatchback
+BYD,Seal,seal,electric,TRUE,automatic,,saloon
+MG,ZS,zs|zs ev,electric,FALSE,automatic,,suv
+MG,MG4,mg4|mg 4,electric,TRUE,automatic,,hatchback
+Tata,Nano,nano,petrol,FALSE,manual,600,hatchback
+Tata,Indica,indica,diesel,FALSE,manual,1400,hatchback
+Tata,Indigo,indigo,diesel,FALSE,manual,1400,saloon
+Mahindra,KUV100,kuv100|kuv 100,petrol,FALSE,manual,1200,suv
+Mahindra,Scorpio,scorpio,diesel,FALSE,manual,2200,suv
+Mahindra,Bolero,bolero,diesel,FALSE,manual,2500,suv
+Peugeot,3008,3008,petrol,FALSE,automatic,1600,suv
+Peugeot,5008,5008,petrol,FALSE,automatic,1600,suv
+Peugeot,208,208,petrol,FALSE,automatic,1200,hatchback
+Volkswagen,Polo,polo,petrol,FALSE,automatic,1200,hatchback
+Volkswagen,Beetle,beetle,petrol,FALSE,manual,1300,hatchback
+Mini,Cooper,cooper,petrol,FALSE,automatic,1500,hatchback
+Ford,Laser,laser,petrol,FALSE,manual,1500,saloon
+Ford,Ranger,ranger,diesel,FALSE,manual,2200,pickup
+Ford,Everest,everest,diesel,FALSE,automatic,2200,suv
+Isuzu,Bighorn,bighorn|big horn,diesel,FALSE,manual,3100,suv
+Isuzu,D-Max,d-max|dmax|d max,diesel,FALSE,manual,2500,pickup
+Datsun,Redi-GO,redi go|redi-go|redigo,petrol,FALSE,manual,800,hatchback
+Datsun,Sunny,sunny,petrol,FALSE,manual,1200,saloon
+Subaru,Forester,forester,petrol,FALSE,automatic,2000,suv
+Subaru,Impreza,impreza|wrx|sti,petrol,FALSE,automatic,2000,saloon
+Chery,QQ,qq,petrol,FALSE,manual,800,hatchback
+Chery,Tiggo,tiggo,petrol,FALSE,automatic,1500,suv
+DFSK,Glory,glory|glory 580,petrol,FALSE,automatic,1500,suv
+Proton,Saga,saga,petrol,FALSE,manual,1300,saloon
+Proton,Persona,persona,petrol,FALSE,automatic,1600,saloon
+Renault,Kwid,kwid,petrol,FALSE,manual,800,hatchback
+Toyota,Corsa,corsa,petrol,FALSE,manual,1300,saloon
+Toyota,Avanza,avanza,petrol,FALSE,manual,1500,mpv
+Toyota,Wigo,wigo,petrol,FALSE,automatic,1000,hatchback
+Toyota,Roomy,roomy,petrol,FALSE,automatic,1000,mpv
+Toyota,Tank,tank,petrol,FALSE,automatic,1000,mpv
+Toyota,Ist,ist,petrol,FALSE,automatic,1300,hatchback
+Suzuki,Zen,zen,petrol,FALSE,manual,1000,hatchback
+Suzuki,Liana,liana,petrol,FALSE,automatic,1500,saloon
+Suzuki,Aerio,aerio,petrol,FALSE,automatic,1500,hatchback
+Hyundai,Getz,getz,petrol,FALSE,manual,1300,hatchback
+Hyundai,Sonata,sonata,petrol,FALSE,automatic,2000,saloon
+Kia,Spectra,spectra,petrol,FALSE,manual,1600,saloon
+Daewoo,Matiz,matiz,petrol,FALSE,manual,800,hatchback
+Mazda,323,323,petrol,FALSE,manual,1500,saloon
+Mazda,Mazda6,mazda 6|mazda6|06|atenza,petrol,FALSE,automatic,2000,saloon
+Peugeot,206,206,petrol,FALSE,manual,1400,hatchback
+Fiat,Punto,punto,petrol,FALSE,manual,1200,hatchback

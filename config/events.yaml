@@ -1,0 +1,95 @@
+# Policy, tax and macro events used as regime dummies and for the exposure map.
+# Every date is checked against the cited source (checked 2026-12-17).
+# "type" is one of: import_policy | tax | macro
+# Where the announced date and the legal (gazette) date differ, both are listed: pick one in the model and say which.
+events:
+  - event_id: E01
+    date: 2020-03-19
+    name: Vehicle import suspension
+    type: import_policy
+    description: Government suspends motor vehicle imports (initially for three months) and CBSL restricts letters of credit for vehicles and non-essential goods, to protect reserves during COVID-19. The suspension was extended and lasted until 2025.
+    source_url: https://dailymirror.lk/breaking-news/Motor-vehicle-imports-suspended-for-three-months/108-185333
+  - event_id: E02
+    date: 2022-03-07
+    name: Rupee allowed to float
+    type: macro
+    description: CBSL allows exchange-rate flexibility (rupee allowed to depreciate to about Rs 230/USD from ~Rs 203); start of the sharp 2022 depreciation.
+    source_url: https://www.cbsl.gov.lk/en/cbsl-policy-package
+  - event_id: E03
+    date: 2022-04-08
+    name: Policy rates raised 700 bp
+    type: macro
+    description: CBSL raises SDFR to 13.50% and SLFR to 14.50% (+700 basis points).
+    source_url: https://www.rappler.com/business/sri-lanka-monetary-policy-tame-inflation-stabilize-economy-april-8-2022/
+  - event_id: E04
+    date: 2022-04-12
+    name: External debt payments suspended
+    type: macro
+    description: Ministry of Finance announces suspension of most external debt servicing (sovereign default).
+    source_url: https://en.wikipedia.org/wiki/Sri_Lanka_sovereign_default
+  - event_id: E05
+    date: 2022-06-01
+    name: VAT raised to 12%
+    type: tax
+    description: Standard VAT rate raised from 8% to 12%.
+    source_url: https://www.vatcalc.com/sri-lanka/sri-lanka-hikes-vat-from-8-to-12/
+  - event_id: E06
+    date: 2022-09-01
+    name: VAT raised to 15%
+    type: tax
+    description: Standard VAT rate raised from 12% to 15%.
+    source_url: https://www.vatcalc.com/sri-lanka/sri-lanka-hikes-vat-from-8-to-12/
+  - event_id: E07
+    date: 2023-03-20
+    name: IMF Extended Fund Facility approved
+    type: macro
+    description: IMF Executive Board approves a US$3 billion EFF arrangement for Sri Lanka.
+    source_url: https://www.imf.org/en/News/Articles/2023/03/20/pr2379-imf-executive-board-approves-under-the-new-eff-arrangement-for-sri-lanka
+  - event_id: E08
+    date: 2023-08-14
+    name: Buses, trucks and special-purpose vehicles allowed
+    type: import_policy
+    description: Extraordinary Gazette 2345/03 allows imports of buses, trucks, bowsers, milk tankers and some special-purpose vehicles; first relaxation since March 2020. No direct effect on cars.
+    source_url: https://www.ft.lk/Front-Page/Govt-lifts-import-restrictions-on-public-vehicles/44-751881
+  - event_id: E09
+    date: 2024-01-01
+    name: VAT raised to 18%
+    type: tax
+    description: Standard VAT rate raised from 15% to 18% and several exemptions removed.
+    source_url: https://kpmg.com/us/en/home/insights/2023/11/tnf-sri-lanka-cabinet-approval-to-increase-vat-rate-to-18-percent-effective-1-january-2024.html
+  - event_id: E10
+    date: 2024-10-01
+    name: Public passenger transport imports reopened (announced date)
+    type: import_policy
+    description: Government's phased plan permits public passenger and special-purpose vehicles from 1 October 2024 (announced schedule). See E13 for the gazette that put Stage I into law.
+    source_url: https://www.sundaytimes.lk/241222/business-times/govt-gradually-lifting-vehicle-import-ban-581116.html
+  - event_id: E11
+    date: 2024-11-27
+    name: Overnight Policy Rate introduced
+    type: macro
+    description: CBSL moves to a single policy rate, the OPR, set at 8.00% (an effective 50 bp cut). Announced 26-Nov-2024, effective 27-Nov-2024.
+    source_url: https://www.cbsl.gov.lk/en/news/monetary-policy-review-no-6-of-2024
+  - event_id: E12
+    date: 2024-12-01
+    name: Commercial / goods vehicle imports reopened (announced date)
+    type: import_policy
+    description: Phased plan permits commercial transport vehicles from 1 December 2024 (announced schedule). The January 2025 gazette (E15) lists goods vehicles with private vehicles from 1 February 2025.
+    source_url: https://www.sundaytimes.lk/241222/business-times/govt-gradually-lifting-vehicle-import-ban-581116.html
+  - event_id: E13
+    date: 2024-12-14
+    name: Stage I gazette in force (buses, special-purpose)
+    type: import_policy
+    description: Stage I of the legal reopening (passenger transport buses and special-purpose vehicles) in force from 14 December 2024.
+    source_url: https://www.ft.lk/Front-Page/Private-vehicle-imports-to-resume-from-1-Feb/44-770725
+  - event_id: E14
+    date: 2025-01-11
+    name: Vehicle excise duty revised
+    type: tax
+    description: Gazette revising excise duty rates on imported vehicles ahead of the reopening, effective immediately; reported to raise vehicle prices by around 20%.
+    source_url: https://www.adaderana.lk/news.php?nid=104897
+  - event_id: E15
+    date: 2025-02-01
+    name: Car and other passenger vehicle imports reopened
+    type: import_policy
+    description: Extraordinary Gazette 2421/04 removes the temporary suspension on imports of private vehicles and goods vehicles from 1 February 2025, with conditions (age limits, late-registration fee).
+    source_url: https://www.ft.lk/Front-Page/Private-vehicle-imports-to-resume-from-1-Feb/44-770725

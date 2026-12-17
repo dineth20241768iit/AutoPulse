@@ -1,0 +1,3596 @@
+{
+ "generated": "2026-12-17T08:06:08Z",
+ "method": "Wayback CDX exact-URL queries (from=2017,to=2026, all status codes kept). Prefix queries were refused by the archive on 2026-12-17, so URLs were enumerated from a 2021+ urlkey list plus generated brand/district/page patterns.",
+ "queried_urls": 714,
+ "urls_with_no_captures": [
+  "autodirect.lk/cars",
+  "autodirect.lk/vehicles",
+  "autolanka.com/suvs.html",
+  "autolanka.com/vans.html",
+  "hitad.lk/en/ads/cars",
+  "ikman.lk/en/ads/monaragala/cars-vehicles",
+  "ikman.lk/en/ads/sri-lanka/cars-vehicles/bmw",
+  "ikman.lk/en/ads/sri-lanka/cars-vehicles/daihatsu",
+  "ikman.lk/en/ads/sri-lanka/cars-vehicles/honda",
+  "ikman.lk/en/ads/sri-lanka/cars-vehicles/mazda",
+  "ikman.lk/en/ads/sri-lanka/cars-vehicles/mercedes-benz",
+  "ikman.lk/en/ads/sri-lanka/cars-vehicles/micro",
+  "ikman.lk/en/ads/sri-lanka/cars-vehicles/mitsubishi",
+  "ikman.lk/en/ads/sri-lanka/cars-vehicles/nissan",
+  "ikman.lk/en/ads/sri-lanka/cars-vehicles/suzuki",
+  "ikman.lk/en/ads/sri-lanka/cars-vehicles/toyota",
+  "ikman.lk/en/ads/sri-lanka/cars/aston-martin?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/aston-martin?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/audi?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/audi?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/austin?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/austin?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/baw?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/baw?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/bmw/520i",
+  "ikman.lk/en/ads/sri-lanka/cars/bmw/e46",
+  "ikman.lk/en/ads/sri-lanka/cars/bmw/i3",
+  "ikman.lk/en/ads/sri-lanka/cars/bmw/i8",
+  "ikman.lk/en/ads/sri-lanka/cars/bmw?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/bmw?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/byd",
+  "ikman.lk/en/ads/sri-lanka/cars/byd?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/byd?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/chery?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/chery?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/chevrolet?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/chevrolet?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/chrysler?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/chrysler?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/daewoo/lanos",
+  "ikman.lk/en/ads/sri-lanka/cars/daewoo?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/daewoo?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/daihatsu?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/daihatsu?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/datsun?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/datsun?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/fiat?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/fiat?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/ford/laser",
+  "ikman.lk/en/ads/sri-lanka/cars/ford/mondeo",
+  "ikman.lk/en/ads/sri-lanka/cars/ford?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/ford?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/honda/integra",
+  "ikman.lk/en/ads/sri-lanka/cars/honda?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/honda?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/hyundai?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/hyundai?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/isuzu?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/isuzu?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/jaguar?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/jaguar?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/jeep?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/jeep?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/kia/sorento",
+  "ikman.lk/en/ads/sri-lanka/cars/kia?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/kia?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/land-rover?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/land-rover?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/lexus?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/lexus?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/mahindra?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/mahindra?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/maruti-suzuki",
+  "ikman.lk/en/ads/sri-lanka/cars/maruti-suzuki?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/maruti-suzuki?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/mazda/6",
+  "ikman.lk/en/ads/sri-lanka/cars/mazda?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/mercedes-benz/s350",
+  "ikman.lk/en/ads/sri-lanka/cars/mercedes-benz?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/mercedes-benz?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/mg?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/mg?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/micro?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/micro?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/mini/cooper",
+  "ikman.lk/en/ads/sri-lanka/cars/mini?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/mini?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/mitsubishi?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/mitsubishi?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/morris?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/morris?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/nissan?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/nissan?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/perodua?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/perodua?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/peugeot/307",
+  "ikman.lk/en/ads/sri-lanka/cars/peugeot?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/peugeot?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/porsche?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/porsche?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/proton?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/proton?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/renault?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/renault?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/ssang-yong?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/ssang-yong?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/subaru?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/subaru?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/suzuki/escudo",
+  "ikman.lk/en/ads/sri-lanka/cars/suzuki/jimny",
+  "ikman.lk/en/ads/sri-lanka/cars/suzuki?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/suzuki?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/tata/indigo",
+  "ikman.lk/en/ads/sri-lanka/cars/tata?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/tata?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/tesla/model-3",
+  "ikman.lk/en/ads/sri-lanka/cars/tesla?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/tesla?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/toyota/fortuner",
+  "ikman.lk/en/ads/sri-lanka/cars/toyota?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/toyota?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/volkswagen?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/volvo?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/volvo?page=3",
+  "ikman.lk/en/ads/sri-lanka/cars/zotye/extreme",
+  "ikman.lk/en/ads/sri-lanka/cars/zotye?page=2",
+  "ikman.lk/en/ads/sri-lanka/cars/zotye?page=3",
+  "ikman.lk/en/ads/sri-lanka/vans?page=2",
+  "ikman.lk/en/ads/sri-lanka/vans?page=3",
+  "ikman.lk/en/ads/sri-lanka/vans?page=4",
+  "ikman.lk/en/ads/sri-lanka/vans?page=5",
+  "lankaads.com/cars",
+  "lankaads.com/vehicles",
+  "patpat.lk/vehicle/car/aston-martin",
+  "patpat.lk/vehicle/car/audi",
+  "patpat.lk/vehicle/car/austin",
+  "patpat.lk/vehicle/car/baw",
+  "patpat.lk/vehicle/car/bmw",
+  "patpat.lk/vehicle/car/byd",
+  "patpat.lk/vehicle/car/chery",
+  "patpat.lk/vehicle/car/chevrolet",
+  "patpat.lk/vehicle/car/chrysler",
+  "patpat.lk/vehicle/car/daewoo",
+  "patpat.lk/vehicle/car/daihatsu",
+  "patpat.lk/vehicle/car/datsun",
+  "patpat.lk/vehicle/car/fiat",
+  "patpat.lk/vehicle/car/ford",
+  "patpat.lk/vehicle/car/honda",
+  "patpat.lk/vehicle/car/hyundai",
+  "patpat.lk/vehicle/car/isuzu",
+  "patpat.lk/vehicle/car/jaguar",
+  "patpat.lk/vehicle/car/jeep",
+  "patpat.lk/vehicle/car/kia",
+  "riyasewana.com/search/aston-martin",
+  "riyasewana.com/search/baw",
+  "riyasewana.com/search/byd",
+  "riyasewana.com/search/cabs",
+  "riyasewana.com/search/cabs?page=2",
+  "riyasewana.com/search/cabs?page=3",
+  "riyasewana.com/search/cabs?page=4",
+  "riyasewana.com/search/cabs?page=5",
+  "riyasewana.com/search/cars/anuradhapura",
+  "riyasewana.com/search/cars/aston-martin",
+  "riyasewana.com/search/cars/baw",
+  "riyasewana.com/search/cars/byd",
+  "riyasewana.com/search/cars/maruti-suzuki",
+  "riyasewana.com/search/cars/ssang-yong",
+  "riyasewana.com/search/crew-cabs?page=2",
+  "riyasewana.com/search/crew-cabs?page=3",
+  "riyasewana.com/search/crew-cabs?page=4",
+  "riyasewana.com/search/crew-cabs?page=5",
+  "riyasewana.com/search/hybrid",
+  "riyasewana.com/search/hybrid?page=2",
+  "riyasewana.com/search/hybrid?page=3",
+  "riyasewana.com/search/hybrid?page=4",
+  "riyasewana.com/search/hybrid?page=5",
+  "riyasewana.com/search/jeeps?page=2",
+  "riyasewana.com/search/jeeps?page=3",
+  "riyasewana.com/search/jeeps?page=4",
+  "riyasewana.com/search/jeeps?page=5",
+  "riyasewana.com/search/maruti-suzuki",
+  "riyasewana.com/search/pickups?page=5",
+  "riyasewana.com/search/ssang-yong",
+  "saleme.lk/ads/sri-lanka/cars/aston-martin",
+  "saleme.lk/ads/sri-lanka/cars/audi",
+  "saleme.lk/ads/sri-lanka/cars/austin",
+  "saleme.lk/ads/sri-lanka/cars/baw",
+  "saleme.lk/ads/sri-lanka/cars/bmw",
+  "saleme.lk/ads/sri-lanka/cars/byd",
+  "saleme.lk/ads/sri-lanka/cars/chery",
+  "saleme.lk/ads/sri-lanka/cars/chevrolet",
+  "saleme.lk/ads/sri-lanka/cars/chrysler",
+  "saleme.lk/ads/sri-lanka/cars/daewoo",
+  "saleme.lk/ads/sri-lanka/cars/daihatsu",
+  "saleme.lk/ads/sri-lanka/cars/datsun",
+  "saleme.lk/ads/sri-lanka/cars/fiat",
+  "saleme.lk/ads/sri-lanka/cars/ford",
+  "saleme.lk/ads/sri-lanka/cars/honda",
+  "saleme.lk/ads/sri-lanka/cars/hyundai",
+  "saleme.lk/ads/sri-lanka/cars/isuzu",
+  "saleme.lk/ads/sri-lanka/cars/jaguar",
+  "saleme.lk/ads/sri-lanka/cars/jeep",
+  "saleme.lk/ads/sri-lanka/cars/kia",
+  "saleme.lk/ads/sri-lanka/suvs",
+  "saleme.lk/ads/sri-lanka/vans",
+  "wow.lk/vehicles",
+  "wow.lk/vehicles/cars"
+ ],
+ "sites": {
+  "autodirect.lk": {
+   "file": "wayback_autodirect_lk.json",
+   "records_all": 170,
+   "captures_200_html": 113,
+   "unique_pages_captured": 1,
+   "unique_content_digests": 112,
+   "by_page_type": {
+    "home": 113
+   },
+   "by_year": {
+    "2017": 28,
+    "2018": 2,
+    "2019": 1,
+    "2020": 9,
+    "2021": 11,
+    "2022": 19,
+    "2023": 15,
+    "2024": 18,
+    "2025": 8,
+    "2026": 2
+   },
+   "months_with_zero_captures_2017_2026": [
+    "2017-01",
+    "2017-02",
+    "2017-03",
+    "2017-12",
+    "2018-01",
+    "2018-02",
+    "2018-03",
+    "2018-05",
+    "2018-06",
+    "2018-07",
+    "2018-08",
+    "2018-10",
+    "2018-11",
+    "2018-12",
+    "2019-01",
+    "2019-02",
+    "2019-03",
+    "2019-04",
+    "2019-05",
+    "2019-07",
+    "2019-08",
+    "2019-09",
+    "2019-10",
+    "2019-11",
+    "2019-12",
+    "2020-01",
+    "2020-02",
+    "2020-03",
+    "2020-04",
+    "2020-05",
+    "2020-06",
+    "2021-02",
+    "2021-03",
+    "2021-06",
+    "2021-08",
+    "2021-11",
+    "2023-02",
+    "2023-09",
+    "2023-11",
+    "2024-02",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-09",
+    "2026-10",
+    "2026-12"
+   ],
+   "by_month": {
+    "2017-04": {
+     "home": 1
+    },
+    "2017-05": {
+     "home": 5
+    },
+    "2017-06": {
+     "home": 3
+    },
+    "2017-07": {
+     "home": 2
+    },
+    "2017-08": {
+     "home": 4
+    },
+    "2017-09": {
+     "home": 5
+    },
+    "2017-10": {
+     "home": 5
+    },
+    "2017-11": {
+     "home": 3
+    },
+    "2018-04": {
+     "home": 1
+    },
+    "2018-09": {
+     "home": 1
+    },
+    "2019-06": {
+     "home": 1
+    },
+    "2020-07": {
+     "home": 1
+    },
+    "2020-08": {
+     "home": 1
+    },
+    "2020-09": {
+     "home": 2
+    },
+    "2020-10": {
+     "home": 1
+    },
+    "2020-11": {
+     "home": 3
+    },
+    "2020-12": {
+     "home": 1
+    },
+    "2021-01": {
+     "home": 1
+    },
+    "2021-04": {
+     "home": 2
+    },
+    "2021-05": {
+     "home": 2
+    },
+    "2021-07": {
+     "home": 1
+    },
+    "2021-09": {
+     "home": 1
+    },
+    "2021-10": {
+     "home": 1
+    },
+    "2021-12": {
+     "home": 3
+    },
+    "2022-01": {
+     "home": 2
+    },
+    "2022-02": {
+     "home": 1
+    },
+    "2022-03": {
+     "home": 2
+    },
+    "2022-04": {
+     "home": 1
+    },
+    "2022-05": {
+     "home": 2
+    },
+    "2022-06": {
+     "home": 3
+    },
+    "2022-07": {
+     "home": 1
+    },
+    "2022-08": {
+     "home": 1
+    },
+    "2022-09": {
+     "home": 1
+    },
+    "2022-10": {
+     "home": 1
+    },
+    "2022-11": {
+     "home": 2
+    },
+    "2022-12": {
+     "home": 2
+    },
+    "2023-01": {
+     "home": 1
+    },
+    "2023-03": {
+     "home": 1
+    },
+    "2023-04": {
+     "home": 7
+    },
+    "2023-05": {
+     "home": 1
+    },
+    "2023-06": {
+     "home": 1
+    },
+    "2023-07": {
+     "home": 1
+    },
+    "2023-08": {
+     "home": 1
+    },
+    "2023-10": {
+     "home": 1
+    },
+    "2023-12": {
+     "home": 1
+    },
+    "2024-01": {
+     "home": 1
+    },
+    "2024-03": {
+     "home": 3
+    },
+    "2024-04": {
+     "home": 1
+    },
+    "2024-05": {
+     "home": 1
+    },
+    "2024-06": {
+     "home": 2
+    },
+    "2024-07": {
+     "home": 3
+    },
+    "2024-08": {
+     "home": 2
+    },
+    "2024-09": {
+     "home": 2
+    },
+    "2024-10": {
+     "home": 1
+    },
+    "2024-11": {
+     "home": 1
+    },
+    "2024-12": {
+     "home": 1
+    },
+    "2025-01": {
+     "home": 1
+    },
+    "2025-02": {
+     "home": 1
+    },
+    "2025-03": {
+     "home": 3
+    },
+    "2025-04": {
+     "home": 2
+    },
+    "2025-05": {
+     "home": 1
+    },
+    "2026-08": {
+     "home": 1
+    },
+    "2026-11": {
+     "home": 1
+    }
+   }
+  },
+  "autolanka.com": {
+   "file": "wayback_autolanka_com.json",
+   "records_all": 511,
+   "captures_200_html": 401,
+   "unique_pages_captured": 3,
+   "unique_content_digests": 399,
+   "by_page_type": {
+    "home": 352,
+    "category": 49
+   },
+   "by_year": {
+    "2017": 60,
+    "2018": 93,
+    "2019": 69,
+    "2020": 39,
+    "2021": 39,
+    "2022": 24,
+    "2023": 24,
+    "2024": 41,
+    "2025": 8,
+    "2026": 4
+   },
+   "months_with_zero_captures_2017_2026": [
+    "2017-01",
+    "2017-02",
+    "2017-03",
+    "2021-08",
+    "2022-09",
+    "2022-10",
+    "2023-11",
+    "2025-02",
+    "2025-04",
+    "2025-05",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-04",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "by_month": {
+    "2017-04": {
+     "home": 1
+    },
+    "2017-05": {
+     "home": 4
+    },
+    "2017-06": {
+     "home": 9
+    },
+    "2017-07": {
+     "home": 9
+    },
+    "2017-08": {
+     "home": 7
+    },
+    "2017-09": {
+     "home": 6
+    },
+    "2017-10": {
+     "home": 8
+    },
+    "2017-11": {
+     "home": 7
+    },
+    "2017-12": {
+     "home": 9
+    },
+    "2018-01": {
+     "home": 8
+    },
+    "2018-02": {
+     "home": 8
+    },
+    "2018-03": {
+     "home": 9
+    },
+    "2018-04": {
+     "home": 8
+    },
+    "2018-05": {
+     "home": 9
+    },
+    "2018-06": {
+     "home": 11
+    },
+    "2018-07": {
+     "home": 8
+    },
+    "2018-08": {
+     "home": 10
+    },
+    "2018-09": {
+     "home": 5
+    },
+    "2018-10": {
+     "home": 8
+    },
+    "2018-11": {
+     "home": 4
+    },
+    "2018-12": {
+     "home": 5
+    },
+    "2019-01": {
+     "home": 7
+    },
+    "2019-02": {
+     "home": 1
+    },
+    "2019-03": {
+     "home": 6
+    },
+    "2019-04": {
+     "home": 6
+    },
+    "2019-05": {
+     "home": 7
+    },
+    "2019-06": {
+     "home": 6
+    },
+    "2019-07": {
+     "home": 8
+    },
+    "2019-08": {
+     "home": 6
+    },
+    "2019-09": {
+     "home": 8
+    },
+    "2019-10": {
+     "home": 4
+    },
+    "2019-11": {
+     "home": 4
+    },
+    "2019-12": {
+     "home": 6
+    },
+    "2020-01": {
+     "home": 2
+    },
+    "2020-02": {
+     "home": 6
+    },
+    "2020-03": {
+     "home": 5
+    },
+    "2020-04": {
+     "home": 2
+    },
+    "2020-05": {
+     "home": 3
+    },
+    "2020-06": {
+     "home": 5
+    },
+    "2020-07": {
+     "home": 3
+    },
+    "2020-08": {
+     "home": 3
+    },
+    "2020-09": {
+     "home": 4
+    },
+    "2020-10": {
+     "home": 2
+    },
+    "2020-11": {
+     "home": 1
+    },
+    "2020-12": {
+     "home": 3
+    },
+    "2021-01": {
+     "home": 3,
+     "category": 5
+    },
+    "2021-02": {
+     "home": 1
+    },
+    "2021-03": {
+     "home": 3
+    },
+    "2021-04": {
+     "home": 1,
+     "category": 2
+    },
+    "2021-05": {
+     "home": 5
+    },
+    "2021-06": {
+     "home": 5
+    },
+    "2021-07": {
+     "home": 1,
+     "category": 2
+    },
+    "2021-09": {
+     "home": 2
+    },
+    "2021-10": {
+     "home": 2,
+     "category": 2
+    },
+    "2021-11": {
+     "category": 1
+    },
+    "2021-12": {
+     "home": 4
+    },
+    "2022-01": {
+     "category": 1
+    },
+    "2022-02": {
+     "home": 2
+    },
+    "2022-03": {
+     "home": 1,
+     "category": 1
+    },
+    "2022-04": {
+     "home": 2
+    },
+    "2022-05": {
+     "home": 3,
+     "category": 1
+    },
+    "2022-06": {
+     "home": 1
+    },
+    "2022-07": {
+     "home": 4,
+     "category": 1
+    },
+    "2022-08": {
+     "home": 2,
+     "category": 1
+    },
+    "2022-11": {
+     "category": 1
+    },
+    "2022-12": {
+     "home": 2,
+     "category": 1
+    },
+    "2023-01": {
+     "home": 2
+    },
+    "2023-02": {
+     "home": 1
+    },
+    "2023-03": {
+     "home": 3,
+     "category": 2
+    },
+    "2023-04": {
+     "home": 1
+    },
+    "2023-05": {
+     "home": 2
+    },
+    "2023-06": {
+     "home": 2
+    },
+    "2023-07": {
+     "home": 1
+    },
+    "2023-08": {
+     "home": 3
+    },
+    "2023-09": {
+     "home": 1
+    },
+    "2023-10": {
+     "category": 3
+    },
+    "2023-12": {
+     "home": 1,
+     "category": 2
+    },
+    "2024-01": {
+     "home": 2
+    },
+    "2024-02": {
+     "home": 1,
+     "category": 1
+    },
+    "2024-03": {
+     "home": 2,
+     "category": 2
+    },
+    "2024-04": {
+     "category": 3
+    },
+    "2024-05": {
+     "category": 4
+    },
+    "2024-06": {
+     "category": 5
+    },
+    "2024-07": {
+     "home": 3,
+     "category": 2
+    },
+    "2024-08": {
+     "home": 1
+    },
+    "2024-09": {
+     "home": 5,
+     "category": 2
+    },
+    "2024-10": {
+     "home": 2,
+     "category": 1
+    },
+    "2024-11": {
+     "home": 4
+    },
+    "2024-12": {
+     "category": 1
+    },
+    "2025-01": {
+     "home": 3
+    },
+    "2025-03": {
+     "home": 1
+    },
+    "2025-06": {
+     "home": 1
+    },
+    "2025-07": {
+     "home": 1,
+     "category": 1
+    },
+    "2025-08": {
+     "home": 1
+    },
+    "2026-02": {
+     "home": 1,
+     "category": 1
+    },
+    "2026-03": {
+     "home": 1
+    },
+    "2026-05": {
+     "home": 1
+    }
+   }
+  },
+  "carmudi.lk": {
+   "file": "wayback_carmudi_lk.json",
+   "records_all": 150,
+   "captures_200_html": 50,
+   "unique_pages_captured": 3,
+   "unique_content_digests": 49,
+   "by_page_type": {
+    "home": 28,
+    "category": 22
+   },
+   "by_year": {
+    "2017": 11,
+    "2018": 5,
+    "2019": 31,
+    "2021": 2,
+    "2026": 1
+   },
+   "months_with_zero_captures_2017_2026": [
+    "2017-02",
+    "2017-05",
+    "2017-11",
+    "2017-12",
+    "2018-03",
+    "2018-04",
+    "2018-05",
+    "2018-06",
+    "2018-07",
+    "2018-08",
+    "2018-09",
+    "2018-10",
+    "2018-12",
+    "2019-02",
+    "2019-03",
+    "2019-05",
+    "2020-01",
+    "2020-02",
+    "2020-03",
+    "2020-04",
+    "2020-05",
+    "2020-06",
+    "2020-07",
+    "2020-08",
+    "2020-09",
+    "2020-10",
+    "2020-11",
+    "2020-12",
+    "2021-01",
+    "2021-02",
+    "2021-03",
+    "2021-06",
+    "2021-07",
+    "2021-08",
+    "2021-09",
+    "2021-10",
+    "2021-11",
+    "2021-12",
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "by_month": {
+    "2017-01": {
+     "home": 1
+    },
+    "2017-03": {
+     "category": 1
+    },
+    "2017-04": {
+     "home": 1
+    },
+    "2017-06": {
+     "home": 3,
+     "category": 1
+    },
+    "2017-07": {
+     "category": 1
+    },
+    "2017-08": {
+     "home": 1
+    },
+    "2017-09": {
+     "category": 1
+    },
+    "2017-10": {
+     "home": 1
+    },
+    "2018-01": {
+     "home": 2
+    },
+    "2018-02": {
+     "home": 1
+    },
+    "2018-11": {
+     "home": 2
+    },
+    "2019-01": {
+     "home": 1
+    },
+    "2019-04": {
+     "home": 2
+    },
+    "2019-06": {
+     "home": 1
+    },
+    "2019-07": {
+     "home": 2,
+     "category": 4
+    },
+    "2019-08": {
+     "home": 2,
+     "category": 4
+    },
+    "2019-09": {
+     "home": 2,
+     "category": 2
+    },
+    "2019-10": {
+     "home": 1,
+     "category": 3
+    },
+    "2019-11": {
+     "home": 1,
+     "category": 4
+    },
+    "2019-12": {
+     "home": 1,
+     "category": 1
+    },
+    "2021-04": {
+     "home": 1
+    },
+    "2021-05": {
+     "home": 1
+    },
+    "2026-09": {
+     "home": 1
+    }
+   }
+  },
+  "hitad.lk": {
+   "file": "wayback_hitad_lk.json",
+   "records_all": 1562,
+   "captures_200_html": 1211,
+   "unique_pages_captured": 2,
+   "unique_content_digests": 1137,
+   "by_page_type": {
+    "home": 1205,
+    "category": 6
+   },
+   "by_year": {
+    "2017": 277,
+    "2018": 347,
+    "2019": 318,
+    "2020": 56,
+    "2021": 33,
+    "2022": 24,
+    "2023": 18,
+    "2024": 28,
+    "2025": 28,
+    "2026": 82
+   },
+   "months_with_zero_captures_2017_2026": [
+    "2021-08",
+    "2022-06",
+    "2023-09",
+    "2025-06",
+    "2026-09"
+   ],
+   "by_month": {
+    "2017-01": {
+     "home": 12
+    },
+    "2017-02": {
+     "home": 14
+    },
+    "2017-03": {
+     "home": 15
+    },
+    "2017-04": {
+     "home": 19
+    },
+    "2017-05": {
+     "home": 31
+    },
+    "2017-06": {
+     "home": 31
+    },
+    "2017-07": {
+     "home": 28
+    },
+    "2017-08": {
+     "home": 26
+    },
+    "2017-09": {
+     "home": 24
+    },
+    "2017-10": {
+     "home": 30
+    },
+    "2017-11": {
+     "home": 21
+    },
+    "2017-12": {
+     "home": 26
+    },
+    "2018-01": {
+     "home": 24
+    },
+    "2018-02": {
+     "home": 24
+    },
+    "2018-03": {
+     "home": 28
+    },
+    "2018-04": {
+     "home": 26
+    },
+    "2018-05": {
+     "home": 30
+    },
+    "2018-06": {
+     "home": 29
+    },
+    "2018-07": {
+     "home": 31
+    },
+    "2018-08": {
+     "home": 36
+    },
+    "2018-09": {
+     "home": 30
+    },
+    "2018-10": {
+     "home": 31
+    },
+    "2018-11": {
+     "home": 29
+    },
+    "2018-12": {
+     "home": 29
+    },
+    "2019-01": {
+     "home": 30
+    },
+    "2019-02": {
+     "home": 32
+    },
+    "2019-03": {
+     "home": 30
+    },
+    "2019-04": {
+     "home": 29
+    },
+    "2019-05": {
+     "home": 39
+    },
+    "2019-06": {
+     "home": 49
+    },
+    "2019-07": {
+     "home": 55
+    },
+    "2019-08": {
+     "home": 34
+    },
+    "2019-09": {
+     "home": 8
+    },
+    "2019-10": {
+     "home": 2
+    },
+    "2019-11": {
+     "home": 2
+    },
+    "2019-12": {
+     "home": 8
+    },
+    "2020-01": {
+     "home": 1
+    },
+    "2020-02": {
+     "home": 1
+    },
+    "2020-03": {
+     "home": 3
+    },
+    "2020-04": {
+     "home": 2
+    },
+    "2020-05": {
+     "home": 1
+    },
+    "2020-06": {
+     "home": 7
+    },
+    "2020-07": {
+     "home": 3
+    },
+    "2020-08": {
+     "home": 4
+    },
+    "2020-09": {
+     "home": 6
+    },
+    "2020-10": {
+     "home": 9
+    },
+    "2020-11": {
+     "home": 7
+    },
+    "2020-12": {
+     "home": 12
+    },
+    "2021-01": {
+     "home": 3,
+     "category": 1
+    },
+    "2021-02": {
+     "home": 3,
+     "category": 1
+    },
+    "2021-03": {
+     "home": 3
+    },
+    "2021-04": {
+     "home": 2,
+     "category": 1
+    },
+    "2021-05": {
+     "home": 1,
+     "category": 1
+    },
+    "2021-06": {
+     "home": 3,
+     "category": 2
+    },
+    "2021-07": {
+     "home": 2
+    },
+    "2021-09": {
+     "home": 2
+    },
+    "2021-10": {
+     "home": 5
+    },
+    "2021-11": {
+     "home": 1
+    },
+    "2021-12": {
+     "home": 2
+    },
+    "2022-01": {
+     "home": 1
+    },
+    "2022-02": {
+     "home": 2
+    },
+    "2022-03": {
+     "home": 3
+    },
+    "2022-04": {
+     "home": 2
+    },
+    "2022-05": {
+     "home": 2
+    },
+    "2022-07": {
+     "home": 4
+    },
+    "2022-08": {
+     "home": 3
+    },
+    "2022-09": {
+     "home": 4
+    },
+    "2022-10": {
+     "home": 1
+    },
+    "2022-11": {
+     "home": 1
+    },
+    "2022-12": {
+     "home": 1
+    },
+    "2023-01": {
+     "home": 1
+    },
+    "2023-02": {
+     "home": 2
+    },
+    "2023-03": {
+     "home": 3
+    },
+    "2023-04": {
+     "home": 2
+    },
+    "2023-05": {
+     "home": 4
+    },
+    "2023-06": {
+     "home": 1
+    },
+    "2023-07": {
+     "home": 1
+    },
+    "2023-08": {
+     "home": 1
+    },
+    "2023-10": {
+     "home": 1
+    },
+    "2023-11": {
+     "home": 1
+    },
+    "2023-12": {
+     "home": 1
+    },
+    "2024-01": {
+     "home": 1
+    },
+    "2024-02": {
+     "home": 1
+    },
+    "2024-03": {
+     "home": 1
+    },
+    "2024-04": {
+     "home": 1
+    },
+    "2024-05": {
+     "home": 3
+    },
+    "2024-06": {
+     "home": 2
+    },
+    "2024-07": {
+     "home": 2
+    },
+    "2024-08": {
+     "home": 1
+    },
+    "2024-09": {
+     "home": 5
+    },
+    "2024-10": {
+     "home": 3
+    },
+    "2024-11": {
+     "home": 3
+    },
+    "2024-12": {
+     "home": 5
+    },
+    "2025-01": {
+     "home": 3
+    },
+    "2025-02": {
+     "home": 4
+    },
+    "2025-03": {
+     "home": 3
+    },
+    "2025-04": {
+     "home": 2
+    },
+    "2025-05": {
+     "home": 2
+    },
+    "2025-07": {
+     "home": 3
+    },
+    "2025-08": {
+     "home": 2
+    },
+    "2025-09": {
+     "home": 2
+    },
+    "2025-10": {
+     "home": 1
+    },
+    "2025-11": {
+     "home": 2
+    },
+    "2025-12": {
+     "home": 4
+    },
+    "2026-01": {
+     "home": 13
+    },
+    "2026-02": {
+     "home": 8
+    },
+    "2026-03": {
+     "home": 10
+    },
+    "2026-04": {
+     "home": 6
+    },
+    "2026-05": {
+     "home": 8
+    },
+    "2026-06": {
+     "home": 1
+    },
+    "2026-07": {
+     "home": 2
+    },
+    "2026-08": {
+     "home": 1
+    },
+    "2026-10": {
+     "home": 3
+    },
+    "2026-11": {
+     "home": 18
+    },
+    "2026-12": {
+     "home": 12
+    }
+   }
+  },
+  "ikman.lk": {
+   "file": "wayback_ikman_lk.json",
+   "records_all": 7018,
+   "captures_200_html": 6912,
+   "unique_pages_captured": 357,
+   "unique_content_digests": 6895,
+   "by_page_type": {
+    "district": 3663,
+    "category": 808,
+    "paginated": 335,
+    "brand": 1474,
+    "model": 632
+   },
+   "by_year": {
+    "2017": 1405,
+    "2018": 56,
+    "2019": 39,
+    "2020": 67,
+    "2021": 1124,
+    "2022": 1942,
+    "2023": 1120,
+    "2024": 839,
+    "2025": 219,
+    "2026": 101
+   },
+   "months_with_zero_captures_2017_2026": [
+    "2018-06",
+    "2018-07",
+    "2018-08",
+    "2018-09",
+    "2018-10",
+    "2018-11",
+    "2018-12",
+    "2019-01",
+    "2019-02",
+    "2019-03",
+    "2019-04",
+    "2019-05",
+    "2019-09",
+    "2026-06",
+    "2026-08",
+    "2026-09"
+   ],
+   "by_month": {
+    "2017-01": {
+     "district": 254,
+     "category": 16,
+     "paginated": 59,
+     "brand": 82
+    },
+    "2017-02": {
+     "district": 301,
+     "category": 24,
+     "paginated": 63,
+     "brand": 7
+    },
+    "2017-03": {
+     "district": 258,
+     "category": 20,
+     "paginated": 62,
+     "brand": 30
+    },
+    "2017-04": {
+     "district": 97,
+     "category": 10,
+     "paginated": 26
+    },
+    "2017-05": {
+     "category": 5,
+     "paginated": 10
+    },
+    "2017-06": {
+     "category": 4,
+     "paginated": 8
+    },
+    "2017-07": {
+     "district": 13,
+     "category": 4,
+     "paginated": 7
+    },
+    "2017-08": {
+     "category": 1,
+     "paginated": 2
+    },
+    "2017-09": {
+     "category": 3,
+     "paginated": 6
+    },
+    "2017-10": {
+     "category": 4,
+     "paginated": 8
+    },
+    "2017-11": {
+     "category": 4,
+     "paginated": 8
+    },
+    "2017-12": {
+     "category": 3,
+     "paginated": 6
+    },
+    "2018-01": {
+     "category": 4,
+     "paginated": 8
+    },
+    "2018-02": {
+     "category": 4,
+     "paginated": 8
+    },
+    "2018-03": {
+     "category": 5,
+     "paginated": 10
+    },
+    "2018-04": {
+     "category": 4,
+     "paginated": 8
+    },
+    "2018-05": {
+     "category": 2,
+     "paginated": 3
+    },
+    "2019-06": {
+     "category": 3,
+     "paginated": 5
+    },
+    "2019-07": {
+     "district": 1,
+     "category": 5,
+     "paginated": 10
+    },
+    "2019-08": {
+     "category": 1
+    },
+    "2019-10": {
+     "category": 4
+    },
+    "2019-11": {
+     "category": 4
+    },
+    "2019-12": {
+     "category": 6
+    },
+    "2020-01": {
+     "category": 4
+    },
+    "2020-02": {
+     "category": 5
+    },
+    "2020-03": {
+     "category": 4
+    },
+    "2020-04": {
+     "category": 3
+    },
+    "2020-05": {
+     "category": 6
+    },
+    "2020-06": {
+     "category": 4
+    },
+    "2020-07": {
+     "category": 5
+    },
+    "2020-08": {
+     "district": 2,
+     "category": 7
+    },
+    "2020-09": {
+     "model": 1,
+     "category": 5
+    },
+    "2020-10": {
+     "category": 5
+    },
+    "2020-11": {
+     "brand": 2,
+     "model": 5,
+     "category": 5
+    },
+    "2020-12": {
+     "category": 4
+    },
+    "2021-01": {
+     "brand": 1,
+     "model": 5,
+     "category": 2
+    },
+    "2021-02": {
+     "category": 5
+    },
+    "2021-03": {
+     "category": 5
+    },
+    "2021-04": {
+     "district": 3,
+     "brand": 2,
+     "model": 1,
+     "category": 3
+    },
+    "2021-05": {
+     "district": 6,
+     "brand": 5,
+     "model": 7,
+     "category": 7
+    },
+    "2021-06": {
+     "district": 12,
+     "category": 8,
+     "brand": 6,
+     "model": 10
+    },
+    "2021-07": {
+     "district": 100,
+     "category": 9,
+     "brand": 18,
+     "model": 20
+    },
+    "2021-08": {
+     "district": 125,
+     "category": 10,
+     "brand": 25
+    },
+    "2021-09": {
+     "district": 125,
+     "category": 13,
+     "brand": 26,
+     "model": 35
+    },
+    "2021-10": {
+     "district": 151,
+     "category": 16,
+     "model": 40,
+     "brand": 35
+    },
+    "2021-11": {
+     "district": 126,
+     "category": 10,
+     "brand": 25,
+     "model": 9
+    },
+    "2021-12": {
+     "district": 76,
+     "category": 7,
+     "model": 19,
+     "brand": 16
+    },
+    "2022-01": {
+     "district": 124,
+     "category": 10,
+     "model": 27,
+     "brand": 26
+    },
+    "2022-02": {
+     "district": 125,
+     "category": 10,
+     "brand": 25
+    },
+    "2022-03": {
+     "district": 125,
+     "category": 10,
+     "brand": 25
+    },
+    "2022-04": {
+     "district": 125,
+     "category": 10,
+     "brand": 25
+    },
+    "2022-05": {
+     "district": 141,
+     "category": 13,
+     "model": 7,
+     "brand": 29
+    },
+    "2022-06": {
+     "district": 102,
+     "category": 8,
+     "brand": 21
+    },
+    "2022-07": {
+     "district": 129,
+     "category": 10,
+     "brand": 26
+    },
+    "2022-08": {
+     "district": 100,
+     "category": 9,
+     "brand": 23,
+     "model": 18
+    },
+    "2022-09": {
+     "district": 100,
+     "category": 9,
+     "model": 19,
+     "brand": 20
+    },
+    "2022-10": {
+     "district": 100,
+     "category": 10,
+     "brand": 21,
+     "model": 26
+    },
+    "2022-11": {
+     "district": 101,
+     "category": 10,
+     "model": 9,
+     "brand": 20
+    },
+    "2022-12": {
+     "district": 126,
+     "category": 10,
+     "model": 32,
+     "brand": 26
+    },
+    "2023-01": {
+     "district": 75,
+     "category": 7,
+     "model": 15,
+     "brand": 16,
+     "paginated": 1
+    },
+    "2023-02": {
+     "district": 100,
+     "category": 8,
+     "model": 29,
+     "brand": 20
+    },
+    "2023-03": {
+     "district": 103,
+     "category": 8,
+     "brand": 20
+    },
+    "2023-04": {
+     "district": 100,
+     "category": 8,
+     "brand": 20
+    },
+    "2023-05": {
+     "district": 60,
+     "category": 8,
+     "brand": 20
+    },
+    "2023-06": {
+     "district": 22,
+     "category": 11,
+     "brand": 35,
+     "model": 1
+    },
+    "2023-07": {
+     "district": 15,
+     "category": 9,
+     "brand": 30
+    },
+    "2023-08": {
+     "district": 10,
+     "category": 15,
+     "brand": 50
+    },
+    "2023-09": {
+     "district": 6,
+     "category": 16,
+     "brand": 52,
+     "model": 6
+    },
+    "2023-10": {
+     "district": 2,
+     "category": 14,
+     "brand": 40,
+     "model": 2
+    },
+    "2023-11": {
+     "category": 15,
+     "model": 7,
+     "brand": 50
+    },
+    "2023-12": {
+     "district": 4,
+     "category": 13,
+     "brand": 46,
+     "model": 31
+    },
+    "2024-01": {
+     "category": 12,
+     "brand": 40
+    },
+    "2024-02": {
+     "district": 5,
+     "category": 15,
+     "brand": 50,
+     "model": 22
+    },
+    "2024-03": {
+     "district": 6,
+     "category": 9,
+     "brand": 34,
+     "model": 24
+    },
+    "2024-04": {
+     "district": 6,
+     "category": 24,
+     "brand": 61,
+     "model": 21
+    },
+    "2024-05": {
+     "district": 27,
+     "category": 18,
+     "brand": 60,
+     "model": 14
+    },
+    "2024-06": {
+     "district": 5,
+     "category": 19,
+     "brand": 50,
+     "model": 4
+    },
+    "2024-07": {
+     "district": 3,
+     "category": 14,
+     "brand": 40
+    },
+    "2024-08": {
+     "district": 4,
+     "category": 14,
+     "brand": 40,
+     "model": 1
+    },
+    "2024-09": {
+     "district": 3,
+     "category": 18,
+     "brand": 51,
+     "model": 1
+    },
+    "2024-10": {
+     "district": 1,
+     "category": 9,
+     "brand": 21
+    },
+    "2024-11": {
+     "district": 2,
+     "category": 3,
+     "model": 43,
+     "brand": 7
+    },
+    "2024-12": {
+     "district": 3,
+     "category": 1,
+     "brand": 5,
+     "model": 29
+    },
+    "2025-01": {
+     "district": 5,
+     "category": 2,
+     "brand": 2,
+     "model": 13
+    },
+    "2025-02": {
+     "district": 5,
+     "category": 9,
+     "model": 35
+    },
+    "2025-03": {
+     "district": 18,
+     "category": 3,
+     "brand": 10,
+     "model": 16
+    },
+    "2025-04": {
+     "district": 1,
+     "category": 2
+    },
+    "2025-05": {
+     "category": 3,
+     "paginated": 1
+    },
+    "2025-06": {
+     "category": 2
+    },
+    "2025-07": {
+     "category": 4
+    },
+    "2025-08": {
+     "district": 1,
+     "category": 3,
+     "brand": 5,
+     "model": 2
+    },
+    "2025-09": {
+     "district": 18,
+     "category": 15,
+     "brand": 15,
+     "model": 1
+    },
+    "2025-10": {
+     "category": 5,
+     "model": 3
+    },
+    "2025-11": {
+     "district": 4,
+     "category": 4,
+     "model": 2,
+     "brand": 4
+    },
+    "2025-12": {
+     "category": 4,
+     "brand": 1,
+     "model": 1
+    },
+    "2026-01": {
+     "category": 3,
+     "model": 1
+    },
+    "2026-02": {
+     "category": 2,
+     "model": 1
+    },
+    "2026-03": {
+     "category": 2
+    },
+    "2026-04": {
+     "category": 2
+    },
+    "2026-05": {
+     "category": 2
+    },
+    "2026-07": {
+     "category": 4
+    },
+    "2026-10": {
+     "district": 1,
+     "category": 8,
+     "brand": 6,
+     "model": 15,
+     "paginated": 13
+    },
+    "2026-11": {
+     "category": 18,
+     "brand": 6,
+     "model": 2,
+     "paginated": 3
+    },
+    "2026-12": {
+     "category": 12
+    }
+   }
+  },
+  "lankaads.com": {
+   "file": "wayback_lankaads_com.json",
+   "records_all": 354,
+   "captures_200_html": 216,
+   "unique_pages_captured": 1,
+   "unique_content_digests": 197,
+   "by_page_type": {
+    "home": 216
+   },
+   "by_year": {
+    "2017": 11,
+    "2018": 4,
+    "2022": 16,
+    "2023": 104,
+    "2024": 51,
+    "2025": 27,
+    "2026": 3
+   },
+   "months_with_zero_captures_2017_2026": [
+    "2017-01",
+    "2017-02",
+    "2017-04",
+    "2018-03",
+    "2018-04",
+    "2018-05",
+    "2018-06",
+    "2018-07",
+    "2018-08",
+    "2018-09",
+    "2018-10",
+    "2018-11",
+    "2018-12",
+    "2019-01",
+    "2019-02",
+    "2019-03",
+    "2019-04",
+    "2019-05",
+    "2019-06",
+    "2019-07",
+    "2019-08",
+    "2019-09",
+    "2019-10",
+    "2019-11",
+    "2019-12",
+    "2020-01",
+    "2020-02",
+    "2020-03",
+    "2020-04",
+    "2020-05",
+    "2020-06",
+    "2020-07",
+    "2020-08",
+    "2020-09",
+    "2020-10",
+    "2020-11",
+    "2020-12",
+    "2021-01",
+    "2021-02",
+    "2021-03",
+    "2021-04",
+    "2021-05",
+    "2021-06",
+    "2021-07",
+    "2021-08",
+    "2021-09",
+    "2021-10",
+    "2021-11",
+    "2021-12",
+    "2022-01",
+    "2022-02",
+    "2022-10",
+    "2022-12",
+    "2023-04",
+    "2024-10",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-03",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "by_month": {
+    "2017-03": {
+     "home": 1
+    },
+    "2017-05": {
+     "home": 2
+    },
+    "2017-06": {
+     "home": 1
+    },
+    "2017-07": {
+     "home": 1
+    },
+    "2017-08": {
+     "home": 1
+    },
+    "2017-09": {
+     "home": 2
+    },
+    "2017-10": {
+     "home": 1
+    },
+    "2017-11": {
+     "home": 1
+    },
+    "2017-12": {
+     "home": 1
+    },
+    "2018-01": {
+     "home": 2
+    },
+    "2018-02": {
+     "home": 2
+    },
+    "2022-03": {
+     "home": 2
+    },
+    "2022-04": {
+     "home": 1
+    },
+    "2022-05": {
+     "home": 2
+    },
+    "2022-06": {
+     "home": 2
+    },
+    "2022-07": {
+     "home": 2
+    },
+    "2022-08": {
+     "home": 2
+    },
+    "2022-09": {
+     "home": 4
+    },
+    "2022-11": {
+     "home": 1
+    },
+    "2023-01": {
+     "home": 3
+    },
+    "2023-02": {
+     "home": 5
+    },
+    "2023-03": {
+     "home": 1
+    },
+    "2023-05": {
+     "home": 2
+    },
+    "2023-06": {
+     "home": 1
+    },
+    "2023-07": {
+     "home": 1
+    },
+    "2023-08": {
+     "home": 1
+    },
+    "2023-09": {
+     "home": 1
+    },
+    "2023-10": {
+     "home": 82
+    },
+    "2023-11": {
+     "home": 1
+    },
+    "2023-12": {
+     "home": 6
+    },
+    "2024-01": {
+     "home": 2
+    },
+    "2024-02": {
+     "home": 8
+    },
+    "2024-03": {
+     "home": 8
+    },
+    "2024-04": {
+     "home": 4
+    },
+    "2024-05": {
+     "home": 4
+    },
+    "2024-06": {
+     "home": 3
+    },
+    "2024-07": {
+     "home": 3
+    },
+    "2024-08": {
+     "home": 7
+    },
+    "2024-09": {
+     "home": 6
+    },
+    "2024-11": {
+     "home": 4
+    },
+    "2024-12": {
+     "home": 2
+    },
+    "2025-01": {
+     "home": 1
+    },
+    "2025-02": {
+     "home": 5
+    },
+    "2025-03": {
+     "home": 5
+    },
+    "2025-04": {
+     "home": 6
+    },
+    "2025-05": {
+     "home": 3
+    },
+    "2025-06": {
+     "home": 1
+    },
+    "2025-07": {
+     "home": 4
+    },
+    "2025-08": {
+     "home": 2
+    },
+    "2026-02": {
+     "home": 1
+    },
+    "2026-04": {
+     "home": 2
+    }
+   }
+  },
+  "patpat.lk": {
+   "file": "wayback_patpat_lk.json",
+   "records_all": 500,
+   "captures_200_html": 341,
+   "unique_pages_captured": 7,
+   "unique_content_digests": 328,
+   "by_page_type": {
+    "home": 233,
+    "category": 108
+   },
+   "by_year": {
+    "2017": 69,
+    "2018": 4,
+    "2019": 12,
+    "2020": 32,
+    "2021": 31,
+    "2022": 26,
+    "2023": 32,
+    "2024": 71,
+    "2025": 56,
+    "2026": 8
+   },
+   "months_with_zero_captures_2017_2026": [
+    "2017-01",
+    "2017-11",
+    "2017-12",
+    "2018-03",
+    "2018-04",
+    "2018-05",
+    "2018-06",
+    "2018-07",
+    "2018-08",
+    "2018-10",
+    "2018-11",
+    "2018-12",
+    "2019-02",
+    "2019-03",
+    "2020-01",
+    "2020-02",
+    "2020-05",
+    "2020-06",
+    "2020-07",
+    "2021-11",
+    "2022-02",
+    "2022-04",
+    "2022-05",
+    "2022-12",
+    "2023-02",
+    "2023-07",
+    "2024-01",
+    "2024-08",
+    "2026-06",
+    "2026-08",
+    "2026-09",
+    "2026-11",
+    "2026-12"
+   ],
+   "by_month": {
+    "2017-02": {
+     "home": 2
+    },
+    "2017-03": {
+     "home": 1
+    },
+    "2017-04": {
+     "home": 1
+    },
+    "2017-05": {
+     "home": 9
+    },
+    "2017-06": {
+     "home": 15
+    },
+    "2017-07": {
+     "home": 12
+    },
+    "2017-08": {
+     "home": 11
+    },
+    "2017-09": {
+     "home": 15
+    },
+    "2017-10": {
+     "home": 3
+    },
+    "2018-01": {
+     "home": 1
+    },
+    "2018-02": {
+     "home": 1
+    },
+    "2018-09": {
+     "home": 2
+    },
+    "2019-01": {
+     "home": 1
+    },
+    "2019-04": {
+     "home": 1
+    },
+    "2019-05": {
+     "home": 1
+    },
+    "2019-06": {
+     "home": 1
+    },
+    "2019-07": {
+     "home": 1
+    },
+    "2019-08": {
+     "home": 1
+    },
+    "2019-09": {
+     "home": 1
+    },
+    "2019-10": {
+     "home": 2
+    },
+    "2019-11": {
+     "home": 2
+    },
+    "2019-12": {
+     "home": 1
+    },
+    "2020-03": {
+     "category": 1
+    },
+    "2020-04": {
+     "category": 1
+    },
+    "2020-08": {
+     "category": 5
+    },
+    "2020-09": {
+     "category": 3
+    },
+    "2020-10": {
+     "category": 5
+    },
+    "2020-11": {
+     "category": 5
+    },
+    "2020-12": {
+     "category": 12
+    },
+    "2021-01": {
+     "category": 4
+    },
+    "2021-02": {
+     "category": 1
+    },
+    "2021-03": {
+     "category": 2
+    },
+    "2021-04": {
+     "category": 4
+    },
+    "2021-05": {
+     "category": 2
+    },
+    "2021-06": {
+     "home": 2,
+     "category": 2
+    },
+    "2021-07": {
+     "home": 1,
+     "category": 1
+    },
+    "2021-08": {
+     "home": 1,
+     "category": 1
+    },
+    "2021-09": {
+     "home": 3
+    },
+    "2021-10": {
+     "home": 3
+    },
+    "2021-12": {
+     "home": 3,
+     "category": 1
+    },
+    "2022-01": {
+     "home": 2
+    },
+    "2022-03": {
+     "home": 4
+    },
+    "2022-06": {
+     "home": 4,
+     "category": 4
+    },
+    "2022-07": {
+     "home": 1
+    },
+    "2022-08": {
+     "home": 3
+    },
+    "2022-09": {
+     "home": 2,
+     "category": 3
+    },
+    "2022-10": {
+     "home": 1
+    },
+    "2022-11": {
+     "home": 2
+    },
+    "2023-01": {
+     "home": 3,
+     "category": 1
+    },
+    "2023-03": {
+     "home": 3,
+     "category": 3
+    },
+    "2023-04": {
+     "home": 1
+    },
+    "2023-05": {
+     "home": 5
+    },
+    "2023-06": {
+     "category": 1
+    },
+    "2023-08": {
+     "home": 1
+    },
+    "2023-09": {
+     "home": 1
+    },
+    "2023-10": {
+     "home": 5,
+     "category": 5
+    },
+    "2023-11": {
+     "home": 1
+    },
+    "2023-12": {
+     "home": 1,
+     "category": 1
+    },
+    "2024-02": {
+     "home": 2,
+     "category": 4
+    },
+    "2024-03": {
+     "home": 1
+    },
+    "2024-04": {
+     "home": 8
+    },
+    "2024-05": {
+     "home": 21
+    },
+    "2024-06": {
+     "home": 2
+    },
+    "2024-07": {
+     "home": 3
+    },
+    "2024-09": {
+     "home": 4,
+     "category": 6
+    },
+    "2024-10": {
+     "home": 2,
+     "category": 6
+    },
+    "2024-11": {
+     "home": 4
+    },
+    "2024-12": {
+     "home": 3,
+     "category": 5
+    },
+    "2025-01": {
+     "home": 5,
+     "category": 5
+    },
+    "2025-02": {
+     "home": 8,
+     "category": 2
+    },
+    "2025-03": {
+     "home": 3,
+     "category": 2
+    },
+    "2025-04": {
+     "home": 2,
+     "category": 5
+    },
+    "2025-05": {
+     "home": 1,
+     "category": 5
+    },
+    "2025-06": {
+     "home": 3
+    },
+    "2025-07": {
+     "home": 2
+    },
+    "2025-08": {
+     "home": 5
+    },
+    "2025-09": {
+     "home": 2
+    },
+    "2025-10": {
+     "home": 3
+    },
+    "2025-11": {
+     "home": 2
+    },
+    "2025-12": {
+     "home": 1
+    },
+    "2026-01": {
+     "home": 2
+    },
+    "2026-02": {
+     "home": 1
+    },
+    "2026-03": {
+     "home": 1
+    },
+    "2026-04": {
+     "home": 1
+    },
+    "2026-05": {
+     "home": 1
+    },
+    "2026-07": {
+     "home": 1
+    },
+    "2026-10": {
+     "home": 1
+    }
+   }
+  },
+  "riyasewana.com": {
+   "file": "wayback_riyasewana_com.json",
+   "records_all": 1877,
+   "captures_200_html": 1756,
+   "unique_pages_captured": 129,
+   "unique_content_digests": 1724,
+   "by_page_type": {
+    "home": 308,
+    "search_root": 83,
+    "category": 666,
+    "brand_or_town": 608,
+    "paginated": 91
+   },
+   "by_year": {
+    "2017": 35,
+    "2018": 4,
+    "2019": 207,
+    "2020": 100,
+    "2021": 251,
+    "2022": 254,
+    "2023": 173,
+    "2024": 378,
+    "2025": 249,
+    "2026": 105
+   },
+   "months_with_zero_captures_2017_2026": [
+    "2017-01",
+    "2017-02",
+    "2017-10",
+    "2017-11",
+    "2017-12",
+    "2018-01",
+    "2018-03",
+    "2018-05",
+    "2018-06",
+    "2018-07",
+    "2018-09",
+    "2018-10",
+    "2018-11",
+    "2019-01",
+    "2019-02",
+    "2019-04",
+    "2020-01",
+    "2020-02",
+    "2020-04",
+    "2020-05",
+    "2023-11",
+    "2026-08",
+    "2026-09"
+   ],
+   "by_month": {
+    "2017-03": {
+     "home": 1
+    },
+    "2017-04": {
+     "home": 3
+    },
+    "2017-05": {
+     "home": 8
+    },
+    "2017-06": {
+     "home": 10
+    },
+    "2017-07": {
+     "home": 8
+    },
+    "2017-08": {
+     "home": 4
+    },
+    "2017-09": {
+     "home": 1
+    },
+    "2018-02": {
+     "home": 1
+    },
+    "2018-04": {
+     "home": 1
+    },
+    "2018-08": {
+     "home": 1
+    },
+    "2018-12": {
+     "home": 1
+    },
+    "2019-03": {
+     "search_root": 1,
+     "category": 16,
+     "brand_or_town": 11
+    },
+    "2019-05": {
+     "home": 1
+    },
+    "2019-06": {
+     "home": 1
+    },
+    "2019-07": {
+     "search_root": 1,
+     "category": 19,
+     "brand_or_town": 12,
+     "paginated": 8
+    },
+    "2019-08": {
+     "search_root": 3,
+     "category": 23,
+     "brand_or_town": 1,
+     "paginated": 1
+    },
+    "2019-09": {
+     "home": 1,
+     "search_root": 2,
+     "category": 19,
+     "brand_or_town": 14,
+     "paginated": 8
+    },
+    "2019-10": {
+     "home": 3,
+     "brand_or_town": 1
+    },
+    "2019-11": {
+     "home": 1,
+     "search_root": 2,
+     "category": 19,
+     "brand_or_town": 12
+    },
+    "2019-12": {
+     "home": 3,
+     "search_root": 1,
+     "category": 23
+    },
+    "2020-03": {
+     "home": 1
+    },
+    "2020-06": {
+     "home": 1
+    },
+    "2020-07": {
+     "search_root": 1,
+     "category": 2,
+     "brand_or_town": 1
+    },
+    "2020-08": {
+     "home": 2,
+     "search_root": 1,
+     "category": 9,
+     "brand_or_town": 11
+    },
+    "2020-09": {
+     "home": 2,
+     "brand_or_town": 8,
+     "category": 11
+    },
+    "2020-10": {
+     "home": 2,
+     "search_root": 2,
+     "category": 12,
+     "brand_or_town": 10
+    },
+    "2020-11": {
+     "home": 1,
+     "search_root": 1,
+     "brand_or_town": 3,
+     "category": 4
+    },
+    "2020-12": {
+     "home": 1,
+     "search_root": 2,
+     "brand_or_town": 5,
+     "category": 7
+    },
+    "2021-01": {
+     "home": 2,
+     "search_root": 5,
+     "category": 8,
+     "brand_or_town": 9
+    },
+    "2021-02": {
+     "brand_or_town": 5,
+     "category": 8
+    },
+    "2021-03": {
+     "home": 1,
+     "search_root": 2
+    },
+    "2021-04": {
+     "home": 4,
+     "category": 8,
+     "brand_or_town": 8
+    },
+    "2021-05": {
+     "home": 4,
+     "search_root": 1,
+     "brand_or_town": 8,
+     "category": 11
+    },
+    "2021-06": {
+     "home": 4,
+     "brand_or_town": 16,
+     "category": 14
+    },
+    "2021-07": {
+     "home": 3
+    },
+    "2021-08": {
+     "search_root": 1,
+     "category": 13,
+     "brand_or_town": 8
+    },
+    "2021-09": {
+     "home": 4,
+     "search_root": 1,
+     "brand_or_town": 16,
+     "category": 8
+    },
+    "2021-10": {
+     "home": 4,
+     "search_root": 1,
+     "category": 30,
+     "brand_or_town": 22
+    },
+    "2021-11": {
+     "home": 1,
+     "category": 3,
+     "brand_or_town": 2
+    },
+    "2021-12": {
+     "home": 2,
+     "search_root": 2,
+     "brand_or_town": 6,
+     "category": 6
+    },
+    "2022-01": {
+     "home": 3,
+     "category": 13,
+     "brand_or_town": 12
+    },
+    "2022-02": {
+     "home": 3
+    },
+    "2022-03": {
+     "home": 3
+    },
+    "2022-04": {
+     "home": 5
+    },
+    "2022-05": {
+     "home": 5,
+     "search_root": 3,
+     "category": 23,
+     "brand_or_town": 30,
+     "paginated": 4
+    },
+    "2022-06": {
+     "home": 6,
+     "search_root": 1,
+     "category": 11,
+     "brand_or_town": 6
+    },
+    "2022-07": {
+     "home": 5,
+     "brand_or_town": 4,
+     "category": 6
+    },
+    "2022-08": {
+     "home": 5,
+     "search_root": 3,
+     "brand_or_town": 16,
+     "category": 17
+    },
+    "2022-09": {
+     "home": 4,
+     "category": 3,
+     "brand_or_town": 8
+    },
+    "2022-10": {
+     "home": 4
+    },
+    "2022-11": {
+     "home": 3
+    },
+    "2022-12": {
+     "home": 4,
+     "search_root": 1,
+     "category": 18,
+     "brand_or_town": 21,
+     "paginated": 4
+    },
+    "2023-01": {
+     "home": 3,
+     "search_root": 2
+    },
+    "2023-02": {
+     "home": 4,
+     "category": 3,
+     "brand_or_town": 3
+    },
+    "2023-03": {
+     "home": 7,
+     "search_root": 4,
+     "category": 32,
+     "brand_or_town": 23,
+     "paginated": 1
+    },
+    "2023-04": {
+     "home": 3
+    },
+    "2023-05": {
+     "home": 3,
+     "search_root": 1
+    },
+    "2023-06": {
+     "home": 5,
+     "category": 4,
+     "brand_or_town": 5
+    },
+    "2023-07": {
+     "home": 3,
+     "category": 1
+    },
+    "2023-08": {
+     "home": 2,
+     "category": 2,
+     "brand_or_town": 1
+    },
+    "2023-09": {
+     "home": 3,
+     "search_root": 1,
+     "brand_or_town": 13,
+     "category": 17
+    },
+    "2023-10": {
+     "home": 1
+    },
+    "2023-12": {
+     "home": 2,
+     "search_root": 1,
+     "category": 15,
+     "brand_or_town": 8
+    },
+    "2024-01": {
+     "home": 2,
+     "search_root": 1,
+     "brand_or_town": 1,
+     "category": 1
+    },
+    "2024-02": {
+     "home": 6
+    },
+    "2024-03": {
+     "home": 6,
+     "search_root": 1,
+     "brand_or_town": 8,
+     "category": 14
+    },
+    "2024-04": {
+     "home": 10,
+     "search_root": 1,
+     "category": 48,
+     "brand_or_town": 69,
+     "paginated": 16
+    },
+    "2024-05": {
+     "home": 27,
+     "brand_or_town": 3
+    },
+    "2024-06": {
+     "home": 4,
+     "search_root": 1,
+     "brand_or_town": 10,
+     "category": 11
+    },
+    "2024-07": {
+     "home": 2
+    },
+    "2024-08": {
+     "home": 7,
+     "search_root": 4,
+     "category": 14,
+     "brand_or_town": 11
+    },
+    "2024-09": {
+     "home": 6,
+     "search_root": 3,
+     "category": 25,
+     "brand_or_town": 19,
+     "paginated": 1
+    },
+    "2024-10": {
+     "home": 2,
+     "brand_or_town": 5,
+     "category": 5
+    },
+    "2024-11": {
+     "home": 6,
+     "search_root": 1
+    },
+    "2024-12": {
+     "home": 5,
+     "search_root": 1,
+     "category": 14,
+     "brand_or_town": 7
+    },
+    "2025-01": {
+     "home": 2,
+     "search_root": 1,
+     "brand_or_town": 11,
+     "category": 8
+    },
+    "2025-02": {
+     "home": 6,
+     "search_root": 2,
+     "category": 1
+    },
+    "2025-03": {
+     "home": 5,
+     "search_root": 4,
+     "category": 14,
+     "brand_or_town": 26,
+     "paginated": 7
+    },
+    "2025-04": {
+     "home": 4,
+     "search_root": 2,
+     "category": 15,
+     "brand_or_town": 17,
+     "paginated": 6
+    },
+    "2025-05": {
+     "home": 2,
+     "brand_or_town": 15,
+     "category": 14
+    },
+    "2025-06": {
+     "home": 7,
+     "search_root": 1,
+     "brand_or_town": 9,
+     "category": 2
+    },
+    "2025-07": {
+     "home": 2,
+     "search_root": 3,
+     "category": 2,
+     "brand_or_town": 3
+    },
+    "2025-08": {
+     "home": 3,
+     "search_root": 1,
+     "brand_or_town": 2,
+     "category": 2
+    },
+    "2025-09": {
+     "home": 3,
+     "search_root": 1
+    },
+    "2025-10": {
+     "home": 3,
+     "brand_or_town": 14,
+     "category": 18
+    },
+    "2025-11": {
+     "home": 1,
+     "category": 2,
+     "brand_or_town": 2
+    },
+    "2025-12": {
+     "home": 2,
+     "search_root": 1,
+     "category": 2,
+     "brand_or_town": 1
+    },
+    "2026-01": {
+     "home": 1
+    },
+    "2026-02": {
+     "home": 1,
+     "category": 1
+    },
+    "2026-03": {
+     "home": 1
+    },
+    "2026-04": {
+     "home": 1,
+     "search_root": 3,
+     "category": 2,
+     "brand_or_town": 11,
+     "paginated": 11
+    },
+    "2026-05": {
+     "home": 2
+    },
+    "2026-06": {
+     "home": 1,
+     "search_root": 1,
+     "category": 3,
+     "paginated": 3
+    },
+    "2026-07": {
+     "home": 1,
+     "search_root": 1,
+     "category": 3,
+     "brand_or_town": 1
+    },
+    "2026-10": {
+     "home": 1,
+     "search_root": 1,
+     "category": 7,
+     "brand_or_town": 23,
+     "paginated": 21
+    },
+    "2026-11": {
+     "home": 1,
+     "search_root": 1,
+     "brand_or_town": 1
+    },
+    "2026-12": {
+     "home": 1
+    }
+   }
+  },
+  "saleme.lk": {
+   "file": "wayback_saleme_lk.json",
+   "records_all": 150,
+   "captures_200_html": 113,
+   "unique_pages_captured": 2,
+   "unique_content_digests": 111,
+   "by_page_type": {
+    "home": 94,
+    "category": 19
+   },
+   "by_year": {
+    "2017": 1,
+    "2018": 1,
+    "2019": 14,
+    "2020": 10,
+    "2021": 20,
+    "2022": 20,
+    "2023": 18,
+    "2024": 12,
+    "2025": 17
+   },
+   "months_with_zero_captures_2017_2026": [
+    "2017-01",
+    "2017-02",
+    "2017-03",
+    "2017-04",
+    "2017-05",
+    "2017-06",
+    "2017-07",
+    "2017-08",
+    "2017-09",
+    "2017-10",
+    "2017-12",
+    "2018-01",
+    "2018-02",
+    "2018-03",
+    "2018-04",
+    "2018-05",
+    "2018-06",
+    "2018-07",
+    "2018-09",
+    "2018-10",
+    "2018-11",
+    "2018-12",
+    "2019-02",
+    "2019-03",
+    "2019-04",
+    "2019-05",
+    "2020-01",
+    "2020-02",
+    "2020-03",
+    "2020-04",
+    "2020-06",
+    "2020-07",
+    "2021-11",
+    "2022-02",
+    "2022-06",
+    "2022-11",
+    "2023-01",
+    "2023-04",
+    "2023-07",
+    "2023-08",
+    "2023-11",
+    "2024-01",
+    "2024-03",
+    "2024-08",
+    "2024-12",
+    "2025-06",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "by_month": {
+    "2017-11": {
+     "home": 1
+    },
+    "2018-08": {
+     "home": 1
+    },
+    "2019-01": {
+     "home": 1
+    },
+    "2019-06": {
+     "home": 1
+    },
+    "2019-07": {
+     "home": 2
+    },
+    "2019-08": {
+     "home": 1,
+     "category": 1
+    },
+    "2019-09": {
+     "home": 2
+    },
+    "2019-10": {
+     "home": 1,
+     "category": 1
+    },
+    "2019-11": {
+     "home": 2
+    },
+    "2019-12": {
+     "home": 1,
+     "category": 1
+    },
+    "2020-05": {
+     "home": 1
+    },
+    "2020-08": {
+     "home": 1
+    },
+    "2020-09": {
+     "home": 2,
+     "category": 1
+    },
+    "2020-10": {
+     "home": 1
+    },
+    "2020-11": {
+     "home": 2
+    },
+    "2020-12": {
+     "home": 2
+    },
+    "2021-01": {
+     "home": 1,
+     "category": 1
+    },
+    "2021-02": {
+     "home": 1
+    },
+    "2021-03": {
+     "home": 2
+    },
+    "2021-04": {
+     "home": 1,
+     "category": 1
+    },
+    "2021-05": {
+     "home": 1
+    },
+    "2021-06": {
+     "home": 4
+    },
+    "2021-07": {
+     "home": 1
+    },
+    "2021-08": {
+     "home": 1,
+     "category": 1
+    },
+    "2021-09": {
+     "home": 1
+    },
+    "2021-10": {
+     "home": 2,
+     "category": 1
+    },
+    "2021-12": {
+     "home": 1
+    },
+    "2022-01": {
+     "home": 2,
+     "category": 1
+    },
+    "2022-03": {
+     "home": 1
+    },
+    "2022-04": {
+     "home": 2
+    },
+    "2022-05": {
+     "home": 1,
+     "category": 1
+    },
+    "2022-07": {
+     "home": 1
+    },
+    "2022-08": {
+     "home": 5
+    },
+    "2022-09": {
+     "home": 1,
+     "category": 1
+    },
+    "2022-10": {
+     "home": 2
+    },
+    "2022-12": {
+     "home": 2
+    },
+    "2023-02": {
+     "home": 1,
+     "category": 1
+    },
+    "2023-03": {
+     "home": 3
+    },
+    "2023-05": {
+     "home": 2,
+     "category": 1
+    },
+    "2023-06": {
+     "home": 1
+    },
+    "2023-09": {
+     "home": 2
+    },
+    "2023-10": {
+     "home": 1
+    },
+    "2023-12": {
+     "home": 5,
+     "category": 1
+    },
+    "2024-02": {
+     "home": 1
+    },
+    "2024-04": {
+     "home": 1
+    },
+    "2024-05": {
+     "home": 2
+    },
+    "2024-06": {
+     "home": 1
+    },
+    "2024-07": {
+     "category": 1
+    },
+    "2024-09": {
+     "home": 3
+    },
+    "2024-10": {
+     "home": 1
+    },
+    "2024-11": {
+     "home": 2
+    },
+    "2025-01": {
+     "home": 2,
+     "category": 1
+    },
+    "2025-02": {
+     "home": 3
+    },
+    "2025-03": {
+     "home": 1
+    },
+    "2025-04": {
+     "home": 2,
+     "category": 1
+    },
+    "2025-05": {
+     "home": 2,
+     "category": 1
+    },
+    "2025-07": {
+     "home": 1,
+     "category": 1
+    },
+    "2025-08": {
+     "home": 2
+    }
+   }
+  },
+  "wow.lk": {
+   "file": "wayback_wow_lk.json",
+   "records_all": 369,
+   "captures_200_html": 238,
+   "unique_pages_captured": 1,
+   "unique_content_digests": 228,
+   "by_page_type": {
+    "home": 238
+   },
+   "by_year": {
+    "2017": 90,
+    "2018": 58,
+    "2019": 25,
+    "2023": 8,
+    "2024": 52,
+    "2025": 5
+   },
+   "months_with_zero_captures_2017_2026": [
+    "2017-12",
+    "2019-04",
+    "2019-12",
+    "2020-01",
+    "2020-02",
+    "2020-03",
+    "2020-04",
+    "2020-05",
+    "2020-06",
+    "2020-07",
+    "2020-08",
+    "2020-09",
+    "2020-10",
+    "2020-11",
+    "2020-12",
+    "2021-01",
+    "2021-02",
+    "2021-03",
+    "2021-04",
+    "2021-05",
+    "2021-06",
+    "2021-07",
+    "2021-08",
+    "2021-09",
+    "2021-10",
+    "2021-11",
+    "2021-12",
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-04",
+    "2023-07",
+    "2023-08",
+    "2023-10",
+    "2023-12",
+    "2024-01",
+    "2024-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "by_month": {
+    "2017-01": {
+     "home": 1
+    },
+    "2017-02": {
+     "home": 1
+    },
+    "2017-03": {
+     "home": 2
+    },
+    "2017-04": {
+     "home": 3
+    },
+    "2017-05": {
+     "home": 11
+    },
+    "2017-06": {
+     "home": 13
+    },
+    "2017-07": {
+     "home": 13
+    },
+    "2017-08": {
+     "home": 13
+    },
+    "2017-09": {
+     "home": 13
+    },
+    "2017-10": {
+     "home": 12
+    },
+    "2017-11": {
+     "home": 8
+    },
+    "2018-01": {
+     "home": 1
+    },
+    "2018-02": {
+     "home": 2
+    },
+    "2018-03": {
+     "home": 11
+    },
+    "2018-04": {
+     "home": 8
+    },
+    "2018-05": {
+     "home": 4
+    },
+    "2018-06": {
+     "home": 4
+    },
+    "2018-07": {
+     "home": 7
+    },
+    "2018-08": {
+     "home": 7
+    },
+    "2018-09": {
+     "home": 3
+    },
+    "2018-10": {
+     "home": 2
+    },
+    "2018-11": {
+     "home": 3
+    },
+    "2018-12": {
+     "home": 6
+    },
+    "2019-01": {
+     "home": 4
+    },
+    "2019-02": {
+     "home": 1
+    },
+    "2019-03": {
+     "home": 1
+    },
+    "2019-05": {
+     "home": 2
+    },
+    "2019-06": {
+     "home": 2
+    },
+    "2019-07": {
+     "home": 2
+    },
+    "2019-08": {
+     "home": 3
+    },
+    "2019-09": {
+     "home": 6
+    },
+    "2019-10": {
+     "home": 2
+    },
+    "2019-11": {
+     "home": 2
+    },
+    "2023-02": {
+     "home": 1
+    },
+    "2023-03": {
+     "home": 3
+    },
+    "2023-05": {
+     "home": 1
+    },
+    "2023-06": {
+     "home": 1
+    },
+    "2023-09": {
+     "home": 1
+    },
+    "2023-11": {
+     "home": 1
+    },
+    "2024-02": {
+     "home": 1
+    },
+    "2024-04": {
+     "home": 11
+    },
+    "2024-05": {
+     "home": 25
+    },
+    "2024-06": {
+     "home": 3
+    },
+    "2024-07": {
+     "home": 2
+    },
+    "2024-08": {
+     "home": 2
+    },
+    "2024-09": {
+     "home": 1
+    },
+    "2024-10": {
+     "home": 1
+    },
+    "2024-11": {
+     "home": 3
+    },
+    "2024-12": {
+     "home": 3
+    },
+    "2025-01": {
+     "home": 1
+    },
+    "2025-02": {
+     "home": 1
+    },
+    "2025-03": {
+     "home": 3
+    }
+   }
+  }
+ }
+}
