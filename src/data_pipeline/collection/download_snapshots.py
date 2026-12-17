@@ -107,11 +107,14 @@ def main():
             else:
                 print(f"  giving up on {url}")
                 continue
+            tmp = path.with_suffix(".part")
             if resp.status_code == 200:
-                path.write_bytes(gzip.compress(resp.content))
+                tmp.write_bytes(gzip.compress(resp.content))
             w.writerow([site, r["timestamp"], r["original"], r["query_url"], r["page_type"], r["digest"],
                         path.name if resp.status_code == 200 else "", resp.status_code, len(resp.content)])
             mf.flush()
+            if resp.status_code == 200:
+                tmp.replace(path)  # only a complete file gets the final name, so Ctrl+C never leaves a half file
             done += 1
             if i % 25 == 0:
                 print(f"  {site}: {i}/{len(todo)}")
@@ -123,4 +126,8 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except KeyboardInterrupt:
+        print("\nPaused. Run the same command again to continue where it stopped.")
+        sys.exit(0)
