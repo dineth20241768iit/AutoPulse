@@ -1,0 +1,13 @@
+step,rows_before,rows_dropped,rows_after,note
+input,111854,0,111854,listings.csv
+date range,111854,99,111755,posted before 2016-12 (macro data starts there)
+no make/model/year,111755,333,111422,title could not be parsed
+no price,111422,4378,107044,Negotiable / rent / per-month / missing price
+price out of range,107044,319,106725,"outside Rs 200,000-500,000,000"
+manufacture year out of range,106725,348,106377,before 1960 or after the posting year + 1
+placeholder mileage,106377,0,106377,"mileage_km set to null on 843 rows. > 500,000 km or repeated digits"
+zero mileage on old car,106377,0,106377,mileage_km set to null on 216 rows. 0 km on a car 2+ years old
+price outlier flag,106377,791,105586,> 3x or < 1/3 of the make+model+year median (from build_dataset.py)
+re-posted ads,105586,2558,103028,same source+title+price+mileage within 60 days
+cross-posted on both sites,103028,970,102058,same make/model/year/mileage/price in the same month
+output,102058,0,102058,5996 rows in make+model groups < 20 ads; 993 rows in months with < 100 ads

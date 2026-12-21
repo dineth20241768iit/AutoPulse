@@ -91,3 +91,51 @@ windows in the modelling notebook, not here.
   time); evaluate on a time split (train ≤ T, test > T), not random K-fold, because random folds leak
   future market levels; the monthly stage-2 regression has ~45-60 usable months and collinear macro series
   (FX, CCPI, rates all jumped in 2022), so keep it to a few terms and short lags.
+
+## Cleaning: listings_clean.csv
+
+`uv run python src/data_pipeline/clean_dataset.py` turns `listings.csv` into `listings_clean.csv`.
+Every rule and its row count is written to `cleaning_log.csv`. Build v1.0.0: 111,854 → 102,058 rows.
+
+| step | rows dropped / nulled |
+|---|---|
+| posted before 2016-12 | 99 dropped |
+| title not parsed (no make/model/year) | 333 dropped |
+| no usable price (Negotiable, rent, per month) | 4,378 dropped |
+| price outside Rs 200k – 500M | 319 dropped |
+| manufacture year before 1960 or after posting year + 1 | 348 dropped |
+| placeholder mileage (> 500,000 km or repeated digits like 111111) | 843 mileages set to null |
+| 0 km on a car 2+ years old | 216 mileages set to null |
+| price outlier flag (> 3x or < 1/3 of make+model+year median) | 791 dropped |
+| re-posts: same site, title, price, mileage within 60 days | 2,558 dropped (earliest kept) |
+| cross-posts: same make/model/year/mileage/price on both sites in one month | 970 dropped (ikman copy kept) |
+
+Columns added: `model_n_ads`, `small_model_group` (make+model with < 20 ads), `fuel_from_ad`
+(fuel read from the ad or exact from the model, not guessed), `log_price`, `vehicle_age`,
+`month_n_ads`, `thin_month` (< 100 ads that month).
+
+## Price index: price_index_monthly.csv
+
+`uv run python src/data_pipeline/price_index.py`. Hedonic time-dummy regression on the cleaned
+listings (make+model groups with 20+ ads, residual outliers beyond 4 robust SD trimmed, then refit):
+
+    log(price) = month + make_model + manufacture_year + log(km) + log(km)^2 + km_missing
+                 + source + district + dealer
+
+Month effects → index, **base 2022-01 = 100**. The index is the price change of the same kind of
+car between months, so it is not moved by a shift in which cars get listed (the raw median is).
+Fit for v1.0.0: n = 93,241, R² = 0.971 (incl. model effects). Details in `price_index_fit.txt`.
+
+| column | meaning |
+|---|---|
+| index_all, ci_low_all, ci_high_all, se_all | all listings, 95% CI from HC1 robust errors |
+| n_ads, n_ikman, n_riyasewana | ads in the regression that month |
+| reliable | n_ads ≥ 100. **Use only reliable months in the shock regression** |
+| index_seg_economy / hybrid_ev / luxury / suv | same model fitted on each segment |
+| index_src_ikman / riyasewana | same model fitted on each site (robustness check) |
+| median_price_raw | plain median price, for comparison only |
+| index_all_usd | index_all converted to US dollars with usd_lkr_avg (2022-01 = 100) |
+
+Limits: no data Jun 2018 – Feb 2019 and almost none Jan – Jun 2020; 2016-12 – 2018-05 is ikman only
+and Mar 2019 – Jun 2019 is Riyasewana only, so the 2018 → 2019 link rests on the estimated site
+difference (−2%). Segment and site indices are noisy in months with few ads; read them with `n_ads`.
