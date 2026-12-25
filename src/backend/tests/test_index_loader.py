@@ -17,3 +17,13 @@ def test_blank_index_is_skipped(rows):
 def test_unreliable_month_is_flagged(rows):
     assert rows[("all", "2022-01")][5] == 0
     assert rows[("all", "2022-02")][5] == 1
+
+def test_segment_counts_and_low_sample(rows):
+    assert rows[("economy", "2022-01")][4:6] == (150, 0)
+    assert rows[("suv", "2022-01")][4:6] == (20, 1)
+
+def test_works_without_listings_file(tmp_path):
+    folder = write_files(tmp_path)
+    (tmp_path / "listings_clean.csv").unlink()
+    loaded = {(r[0], r[1]): r for r in load_index(folder)}
+    assert loaded[("suv", "2022-01")][4:6] == (None, 0)

@@ -1,5 +1,8 @@
 import csv
 import os
+from collections import Counter
+
+MIN_LISTINGS = 100   # same limit the price index script uses
 
 # our segment name -> column in price_index_monthly.csv
 SEGMENTS = {
@@ -14,8 +17,18 @@ def read_csv(path):
     with open(path, encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f))
 
+def count_listings(data_dir):
+    """Count the ads behind each segment and month. Empty if the file is not there."""
+    path = os.path.join(data_dir, "listings_clean.csv")
+    if not os.path.exists(path):
+        return Counter()
+    # small model groups are left out of the index, so skip them here too
+    return Counter((r["segment"], r["year_month"]) for r in read_csv(path)
+                   if r["small_model_group"] != "True")
+
 def load_index(data_dir):
     """Turn the wide CSV (one column per segment) into one row per segment and month."""
+    counts = count_listings(data_dir)
     rows = []
     for line in read_csv(os.path.join(data_dir, "price_index_monthly.csv")):
         month = line["year_month"]
@@ -23,7 +36,10 @@ def load_index(data_dir):
             if not line[column]:
                 continue   # no index for this segment in this month
             nominal = float(line[column])
-            count = int(line["n_ads"]) if segment == "all" else None
-            low = line["reliable"] != "True"
+            if segment == "all":
+                count = int(line["n_ads"])
+            else:
+                count = counts[(segment, month)] if counts else None
+            low = line["reliable"] != "True" or (count is not None and count < MIN_LISTINGS)
             rows.append((segment, month, round(nominal, 2), None, count, int(low), 0))
     return rows
