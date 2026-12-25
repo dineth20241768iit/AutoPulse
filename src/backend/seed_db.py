@@ -1,10 +1,11 @@
 import os
 import sqlite3
+import config
 
 def seed(db_path):
     os.makedirs(os.path.dirname(db_path), exist_ok=True)
     conn = sqlite3.connect(db_path)
-    with open("schema.sql", encoding="utf-8") as f:
+    with open(os.path.join(config.BASE_DIR, "schema.sql"), encoding="utf-8") as f:
         conn.executescript(f.read())
     conn.execute("DELETE FROM price_index")   # so re-running doesn't duplicate
     rows = [
@@ -17,4 +18,4 @@ def seed(db_path):
     conn.close()
 
 if __name__ == "__main__":
-    seed("data/carprice.db")
+    seed(config.DATABASE_PATH)
