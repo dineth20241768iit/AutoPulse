@@ -1,7 +1,9 @@
 import csv
 import os
 from collections import Counter
+from inflation import read_ccpi, to_real
 
+BASE_MONTH = "2022-01"   # index is 100 in this month
 MIN_LISTINGS = 100   # same limit the price index script uses
 
 # our segment name -> column in price_index_monthly.csv
@@ -29,6 +31,8 @@ def count_listings(data_dir):
 def load_index(data_dir):
     """Turn the wide CSV (one column per segment) into one row per segment and month."""
     counts = count_listings(data_dir)
+    macro_path = os.path.join(data_dir, "macro_monthly.csv")
+    ccpi = read_ccpi(macro_path) if os.path.exists(macro_path) else {}
     rows = []
     for line in read_csv(os.path.join(data_dir, "price_index_monthly.csv")):
         month = line["year_month"]
@@ -41,5 +45,8 @@ def load_index(data_dir):
             else:
                 count = counts[(segment, month)] if counts else None
             low = line["reliable"] != "True" or (count is not None and count < MIN_LISTINGS)
-            rows.append((segment, month, round(nominal, 2), None, count, int(low), 0))
+            real = to_real(nominal, month, ccpi, BASE_MONTH)
+            if real is not None:
+                real = round(real, 2)
+            rows.append((segment, month, round(nominal, 2), real, count, int(low), 0))
     return rows

@@ -27,3 +27,7 @@ def test_works_without_listings_file(tmp_path):
     (tmp_path / "listings_clean.csv").unlink()
     loaded = {(r[0], r[1]): r for r in load_index(folder)}
     assert loaded[("suv", "2022-01")][4:6] == (None, 0)
+
+def test_real_index_is_filled_when_ccpi_exists(rows):
+    assert rows[("all", "2021-12")][3] == 95.0   # CCPI is the same as the base month
+    assert rows[("all", "2022-02")][3] is None
